@@ -1,0 +1,20 @@
+.mobile-app .booking-bell{position:relative;display:grid;place-items:center;flex:none;width:44px;height:44px;padding:0;border:1px solid #d9e4d7;border-radius:50%;background:#fffdf6;color:#335f50}
+.mobile-app .booking-bell:hover{background:#edf5eb}
+.booking-unread{position:absolute;inset-inline-end:-5px;top:-4px;min-width:18px;height:19px;display:grid;place-items:center;padding:0 4px;border:1px solid #fffdf6;border-radius:999px;background:#a43f2f;color:white;font-size:11px;font-weight:750;white-space:nowrap}
+.mobile-app .map-booking-bell{align-self:center;box-shadow:0 2px 10px #314f4330}
+@media(min-width:1024px){.mobile-app .map-booking-bell{display:none}}
+@media(max-width:359px){.mobile-app .map-booking-bell{width:44px}.mobile-app .map-search-row{gap:6px}}
+.booking-notification-sheet .sheet-header small{display:block;color:#507363;margin-top:4px}
+.booking-notification-list{list-style:none;padding:0;margin:4px 0 14px;display:grid;gap:6px}
+.mobile-app .booking-notification-list li button{display:grid;grid-template-columns:8px minmax(0,1fr) 17px;text-align:start;align-items:center;gap:10px;width:100%;min-height:64px;padding:10px 12px;border:1px solid #dee7d9;border-radius:14px;background:#fffdf8;color:#2e5346}
+.mobile-app .booking-notification-list li button[data-unread=true]{background:#eaf4e8;border-color:#cedfce}
+.booking-notification-list :is(strong,small,time){display:block;overflow-wrap:anywhere}
+.booking-notification-list :is(small,time){color:#4e6e60;font-size:13px;line-height:1.45}
+.booking-notification-list time{font-size:11px;margin-top:3px}
+.booking-notification-list button[data-unread=true] .booking-notification-dot{width:8px;height:8px;border-radius:50%;background:#a43f2f}
+.booking-notification-empty{padding:24px 8px;text-align:center;color:#507363}
+.booking-notification-preview{position:fixed;top:calc(12px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:25;width:min(360px,calc(100% - 26px));display:flex;align-items:center;gap:2px;padding:4px;border:1px solid #ccddcc;border-radius:16px;background:#f9fcf4;color:#2c5746;box-shadow:0 7px 22px #223e3c30}
+.mobile-app .booking-notification-open{display:grid;grid-template-columns:19px minmax(0,1fr) 18px;align-items:center;gap:8px;flex:1;min-width:0;min-height:46px;padding:6px 8px;text-align:start;color:inherit;background:transparent}
+.booking-notification-preview :is(strong,small){display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.booking-notification-preview small{color:#4e6e60}
+.mobile-app .booking-notification-dismiss{display:grid;place-items:center;flex:none;width:44px;height:44px;padding:0;background:transparent;color:#375d50}

@@ -1,0 +1,20 @@
+.mobile-app .nearby-layout .travel-weather { grid-template-columns: minmax(0, 1fr); align-items: stretch; gap: 10px; }
+.travel-weather > header, .forecast-stop-title { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.travel-weather h2, .travel-weather h3, .travel-weather p { margin: 0; }
+.travel-weather h2, .travel-weather header button { display: inline-flex; align-items: center; gap: 6px; }
+.travel-weather h2 { font-size: 1.125rem; }
+.travel-weather h3 { font-size: 1rem; overflow-wrap: anywhere; }
+.forecast-stop { min-width: 0; display: grid; gap: 8px; padding: 12px; border: 1px solid #d8e1d8; border-radius: 16px; background: #fffdf7; }
+.forecast-stop-controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.forecast-stop-controls label:only-child { grid-column: 1/-1; }
+.forecast-planned-day { display:flex; align-items:center; flex-wrap:wrap; gap:5px; color:#2e5947; font-size:.9rem; font-weight:650; }
+.forecast-plan-unavailable { padding:9px; border-radius:9px; background:#f5efe0; color:#5c4828; }
+.forecast-stop-controls label { min-width: 0; display: grid; gap: 3px; font-size: .8125rem; }
+.forecast-stop-controls select, .forecast-stop-search input { min-width: 0; width: 100%; min-height: 44px; padding: 6px; border: 1px solid #c9d9cb; border-radius: 10px; background: #fff; color: inherit; }
+.forecast-stop-result { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; }
+.forecast-stop-result small:not(:empty) { display: block; width: 100%; overflow-wrap: anywhere; }
+.forecast-stop-result small:empty { display: none; }
+.forecast-stop-result strong { font-size: 1.5rem; }
+.forecast-stop-search form { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px; }
+.forecast-place-options { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.forecast-place-options .secondary { min-height: 44px; flex-wrap: wrap; }

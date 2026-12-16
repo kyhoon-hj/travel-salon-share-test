@@ -1,0 +1,126 @@
+.travel-prop {
+  display: block;
+  object-fit: contain;
+  flex: none;
+  pointer-events: none;
+}
+
+.mobile-app .brand { gap: 8px; letter-spacing: -.055em; }
+.mobile-app .brand-mark {
+  width: 38px;
+  height: 38px;
+  background: #faf0dd;
+  border-radius: 13px;
+}
+.brand-mark .g1-art { width: 36px; height: 36px; }
+.mobile-app .region-select select { min-height: 44px; }
+
+.mobile-app .journal-cover {
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid #e5ddcb;
+  background: #fffcf5;
+  box-shadow: 0 4px 12px #73482e09;
+}
+.mobile-app .journal-cover .g1-intro {
+  padding: 16px clamp(14px, 4vw, 24px) 14px;
+  gap: 8px;
+  background: #fbeccb url('/assets/moa/postcard.webp') center / cover no-repeat;
+}
+.journal-cover .g1-intro p { color: #435742; }
+.mobile-app .journal-cover .g1-hero-art { justify-self: end; }
+.journal-cover .g1-hero-art .g1-art { height: clamp(80px, 22vw, 114px); }
+.journal-cover .g1-hero-art span {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 12px;
+  background: #fff9ebf2;
+  color: #425d50;
+}
+.mobile-app .journal-cover .moa-guide-trigger { min-height:44px; padding:4px; border:1px solid #b7c6ac; border-radius:15px; background:#fff9ebeb; }
+.moa-guide-trigger strong { display:block; color:#264f42; font-size:.875rem; overflow-wrap:anywhere; }
+.journal-cover .moa-guide-trigger span { padding:2px 4px; background:none; }
+.moa-guide-content { display:grid; gap:8px; padding:12px 16px 18px; overflow:auto; }
+.moa-guide-intro { display:grid; grid-template-columns:68px minmax(0,1fr); gap:10px; align-items:center; }
+.moa-guide-intro p { margin:0; line-height:1.5; }
+.moa-guide-content button { display:flex; align-items:center; justify-content:center; gap:6px; min-height:44px; }
+.moa-guide-trip-map svg { flex:none; }
+.moa-guide-trip-map > span { min-width:0; overflow-wrap:anywhere; }
+.moa-guide-next-trip { display:block; margin-top:2px; }
+.mobile-app .journal-cover .g1-main-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 8px;
+  padding: 10px;
+}
+.mobile-app .journal-cover .g1-main-actions button,
+.mobile-app .nearby-shortcuts button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-width: 0;
+  min-height: 50px;
+  padding: 4px 6px;
+  border-radius: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.journal-cover .g1-main-actions .travel-prop { width: 34px; height: 34px; }
+.mobile-app .journal-cover .g1-main-actions .primary { background: #2d6054; color: white; }
+.mobile-app .journal-cover .g1-main-actions .secondary { background: #f0f3e7; color: #2f5549; }
+.journal-mine .journal-cover .g1-intro {
+  background: radial-gradient(ellipse at 95% 18%, #fff6df, transparent 58%),#f5e6d8;
+}
+.journal-feed .empty-state .travel-prop { width: 75px; height: 75px; }
+.mobile-app .feed-chips button, .mobile-app .event-chips button { border-radius: 24px; }
+.mobile-app .journal-tools .weather-strip,
+.mobile-app .journal-tools .wallet-entry,
+.mobile-app .journal-tools .gallery-connect {
+  border: 1px solid #e4dfd0;
+  border-radius: 18px;
+  background: #fffdf7;
+  padding: 14px;
+}
+.journal-tools { display: flex; flex-direction: column; gap: 10px; }
+.mobile-app .journal-tools .gallery-connect { margin: 0; }
+.journal-tools .weather-strip .travel-prop { width: 46px; height: 46px; }
+.mobile-app .journal-tools .wallet-entry { grid-template-columns: 46px 1fr 20px; min-height: 74px; }
+.wallet-entry .g1-art { width: 46px; height: 46px; }
+.photo-source-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.mobile-app .photo-source-actions > button { flex-direction: column; min-height: 82px; padding: 10px 8px; line-height: 1.35; }
+.photo-camera video { display: block; width: 100%; max-height: 48dvh; border-radius: 16px; background: #273a31; }
+.photo-camera video[hidden] { display: none; }
+.registration-photo .travel-prop { width: 38px; height: 38px; }
+
+.mobile-app .nearby-page > .intro {
+  margin: 16px 0 10px;
+  padding: 22px 60px 22px 18px;
+  border: 1px solid #e5ddcb;
+  border-radius: 20px;
+  background: #fcebcf url('/assets/moa/postcard.webp') center / cover no-repeat;
+}
+.mobile-app .nearby-page > .intro h1 { padding: 0; }
+.mobile-app .nearby-page .intro-refresh { top: 14px; right: 12px; background: #fffaf1; }
+.nearby-shortcuts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0 0 16px; }
+.mobile-app .nearby-shortcuts button { background: #fffdf7; border: 1px solid #dedfce; color: #35594e; }
+.nearby-shortcuts .travel-prop, .map-search-launch .travel-prop { width: 29px; height: 29px; }
+.mobile-app .map-shortcuts button:not([aria-pressed=true]) svg { color: #365f64; }
+.mobile-app .map-shortcuts button[data-tool=aircraft]:not([aria-pressed=true]) svg { color: #a34f35; }
+.mobile-app .map-shortcuts button[data-tool=cctv] svg { color: #62527d; }
+
+.mobile-app .bottom-nav > button:not(.write-button) { gap: 1px; border-radius: 15px; line-height: 1.4; }
+.bottom-nav .travel-prop { width: 31px; height: 31px; }
+.mobile-app .bottom-nav > button.active { background: #e6efe2; color: #244d41; }
+@media (min-width: 1024px) {
+  .mobile-app .bottom-nav::before {
+    display: none;
+  }
+  .bottom-nav .travel-prop { width: 37px; height: 37px; }
+}
+
+.share-manage-row,.wish-list>div {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.6rem;padding:.8rem 0;border-bottom:1px solid #e5ded4}
+.share-manage-row small {display:block;margin-top:.25rem}
+.share-manage-row .confirmation {flex-basis:100%}
+.wish-list {padding:.75rem}
+.wish-list button,.timeline-date-controls select {min-height:44px}

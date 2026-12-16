@@ -1,0 +1,22 @@
+.map-sheet {
+  position: fixed;
+  margin: auto auto 0;
+  width: min(100%, 540px);
+  max-width: 100%;
+  max-height: 90dvh;
+  border: 1px solid #dbdfd1;
+  border-radius: 24px 24px 0 0;
+  padding: 0;
+  background: #fbf9f2;
+  color: #24453b;
+  overflow: hidden;
+  box-shadow: 0 16px 56px #1b332a40;
+}
+.map-sheet::backdrop { background: #20382e78; }
+.map-sheet-inner { display: flex; flex-direction: column; max-height: 90dvh; }
+.map-sheet .sheet-header { padding: 12px 16px 4px; margin: 0; }
+.map-sheet .sheet-header h2 { overflow-wrap: anywhere; }
+.map-sheet .sheet-header .icon-button { width: 44px; height: 44px; }
+@media(min-width:700px) {
+  .map-sheet { margin: auto; border-radius: 24px; }
+}

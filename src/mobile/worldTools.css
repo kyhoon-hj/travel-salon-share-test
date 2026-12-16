@@ -1,0 +1,44 @@
+.world-panel{position:absolute;z-index:25;bottom:30px;left:12px;right:12px;max-width:480px;margin:0 auto;background:#fffdf6;color:#283e35;border:1px solid #e4e9dc;border-radius:24px;box-shadow:0 8px 32px #152c3533;overflow:hidden;font-size:16px;line-height:1.5}
+.mobile-app .world-course-back{display:flex;align-items:center;gap:3px;min-height:44px;padding:6px 8px;border-radius:12px;background:#e6f1e7;color:#254f43;font-weight:700;text-align:start}
+.world-course-back svg{flex-shrink:0}
+.world-panel>header{display:flex;align-items:center;gap:4px;min-height:62px;padding:5px 10px;border-bottom:1px solid #e9eadf}.world-panel>header strong{flex:1;font-size:18px;padding-left:7px}.world-panel button,.world-panel select,.world-panel input:not([type=checkbox]){font-size:16px;min-height:48px}.world-panel .icon-button{min-width:48px;flex-shrink:0}.world-body{padding:16px;max-height:min(48dvh,460px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}.world-body>*+*{margin-top:12px}.world-body p{margin-bottom:0}.world-body small{font-size:13px;line-height:1.55;color:#67766e;display:block}.world-body .full{display:flex;align-items:center;justify-content:center;gap:8px}.world-body select,.world-body input:not([type=checkbox]):not([type=range]){width:100%;min-width:0;border:1px solid #d9e0d5;border-radius:12px;background:#fff;padding:10px;color:#283e35}.world-body label{display:block}.world-body label select{margin-top:7px}.world-intro{color:#637768;margin-top:0}.world-menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.world-menu-grid>button{display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left;border-radius:17px;background:#f1f3e9;padding:15px 12px;color:#416c57;min-height:126px}.world-menu-grid strong{font-size:17px;color:#2c4438}.world-menu-grid span{font-size:13px;color:#627365}.world-menu-grid>button:nth-child(2),.world-menu-grid>button:nth-child(4){background:#eef4f6;color:#526e82}.world-tabs{display:flex;gap:6px}.world-tabs>button{min-width:0;flex:1;display:flex;align-items:center;justify-content:center;gap:4px;padding:9px 6px;border:1px solid #dce3d7;border-radius:12px;background:#f5f6ed;color:#516855;line-height:1.3}.world-tabs>button[aria-pressed=true]{background:#416c57;color:white;border-color:#416c57}.world-slider input{display:block;width:100%;accent-color:#4a8468;min-height:44px;margin:5px 0}.world-body .world-check{display:flex;align-items:center;gap:10px;min-height:48px}.world-check input{width:22px;height:22px;accent-color:#416c57;flex-shrink:0}.world-weather-stats{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;background:#eff4e9;padding:14px 2px;border-radius:16px}.world-weather-stats span{font-size:19px;font-weight:600}.world-weather-stats small{font-weight:400}.world-credit{font-size:13px;line-height:1.6;color:#64776d}.world-credit a{color:#3b7167;text-decoration:underline}.world-status,.world-info{padding:10px 12px;background:#f1f4eb;border-radius:13px;font-size:14px}.world-status{color:#416c57}.world-item{background:#eff3ee;border-radius:16px;padding:14px}.world-item a{display:block;text-decoration:underline;margin-top:10px}.world-search{display:flex;gap:8px}.world-search button{flex-shrink:0}.world-route-points{display:grid;gap:8px}.world-route-points>div{display:flex;align-items:center;border:1px solid #dce3d7;border-radius:13px;overflow:hidden}.world-route-points>div>button:first-child{display:flex;align-items:center;gap:10px;flex:1;min-width:0;text-align:left;background:#f8f8ef;padding:12px}.world-route-points b{white-space:nowrap;color:#416c57}.world-route-points span{font-size:14px;word-break:break-word}.world-route-summary{display:flex;align-items:center;gap:18px;padding:14px;border-radius:16px;background:#edf3e7}.world-route-summary strong{font-size:24px}.world-panel details summary{cursor:pointer;min-height:48px;padding:12px 4px}.world-route-steps{padding-left:24px}.world-route-steps button{text-align:left;background:transparent;color:#344f41;width:100%;padding:10px 4px}.world-route-steps li{border-bottom:1px solid #e0e7da}.world-dev-note{padding-top:10px;border-top:1px solid #e9eadd}.world-crosshair{position:absolute;inset:0;pointer-events:none;display:grid;place-items:center;z-index:20}.world-crosshair span{color:#416c57;background:#fffef5dd;border:2px solid #416c57;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:32px;line-height:1;box-shadow:0 2px 10px #152c3544}.world-pick-actions{display:flex;gap:8px;padding:10px}.world-pick-actions button:last-child{flex:1}.world-wind-canvas{position:absolute;inset:0;pointer-events:none;z-index:2;width:100%;height:100%}.map-tab:has(.world-panel)>.map-top,.map-tab:has(.world-panel)>.map-bottom-actions{display:none}.travel-map:has(.world-panel)>.map-view-controls{top:12px}.world-panel.is-collapsed header{border-bottom:0}.map-view-controls .world-tools-launch{font-weight:700;background:#eff4e4;border:1px solid #d7e2cd;min-height:48px}
+@media(min-width:800px){.world-panel{left:16px;right:auto;width:400px;max-width:calc(100% - 32px)}.world-body{max-height:min(62dvh,540px)}}
+@media(max-height:550px){.world-body{max-height:40dvh}.world-panel{bottom:24px}.world-menu-grid>button{min-height:85px}}
+.route-place-search {
+  display: grid;
+  gap: 8px;
+  padding: 10px;
+  background: #f0f4ec;
+  border-radius: 14px;
+}
+.route-place-search label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.route-place-search input { min-width: 0; }
+.route-place-search ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 180px;
+  overflow-y: auto;
+}
+.mobile-app .route-place-search li button {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 49px;
+  gap: 8px;
+  padding: 6px;
+  background: transparent;
+  text-align: left;
+  color: #294b3d;
+}
+.route-place-search li + li { border-top: 1px solid #d8e4d3; }
+.route-place-search li svg { flex: none; }
+.route-place-search li small { display: block; }
+.world-korea-cloud{display:grid;gap:12px}
+.world-korea-cloud p{margin:0}
+.world-satellite-image{display:block;width:100%;height:auto;max-height:38dvh;object-fit:contain;background:#edf1ef;border-radius:14px}
+.world-weather-stats>span{min-width:0;overflow-wrap:anywhere}

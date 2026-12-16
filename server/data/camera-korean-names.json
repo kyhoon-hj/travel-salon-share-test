@@ -1,0 +1,1492 @@
+{
+  "argus-ansan-samil-road-chunghyo-ansan-59aad2": {
+    "name": "삼일로·충효",
+    "place": "안산",
+    "sourceName": "Samil Road, Chunghyo, Ansan"
+  },
+  "argus-ansan-industrial-park-intersection-ansan-990dca": {
+    "name": "공단 사거리",
+    "place": "안산",
+    "sourceName": "Industrial Park Intersection, Ansan"
+  },
+  "argus-ansan-semi-industrial-zone-intersection-ansan-23e168": {
+    "name": "준공업단지 사거리",
+    "place": "안산",
+    "sourceName": "Semi-industrial Zone Intersection, Ansan"
+  },
+  "argus-ansan-hanyang-plaza-junction-ansan-2c5af1": {
+    "name": "한양프라자 교차로",
+    "place": "안산",
+    "sourceName": "Hanyang Plaza Junction, Ansan"
+  },
+  "argus-ansan-yeonsu-won-junction-ansan-bbd6da": {
+    "name": "연수원 교차로",
+    "place": "안산",
+    "sourceName": "Yeonsu Won Junction, Ansan"
+  },
+  "argus-ansan-lake-park-intersection-ansan-3ef5f7": {
+    "name": "호수공원 사거리",
+    "place": "안산",
+    "sourceName": "Lake Park Intersection, Ansan"
+  },
+  "argus-ansan-ansan-university-ansan-ba6831": {
+    "name": "안산대학교",
+    "place": "안산",
+    "sourceName": "Ansan University, Ansan"
+  },
+  "argus-ansan-ansan-high-school-ansan-5f4f63": {
+    "name": "안산고등학교",
+    "place": "안산",
+    "sourceName": "Ansan High School, Ansan"
+  },
+  "argus-ansan-mtv-11-ro-ansan-f38f84": {
+    "name": "엠티브이 11로",
+    "place": "안산",
+    "sourceName": "MTV 11-ro, Ansan"
+  },
+  "argus-ansan-sihwa-bridge-intersection-ansan-ef5935": {
+    "name": "시화교 사거리",
+    "place": "안산",
+    "sourceName": "Sihwa Bridge Intersection, Ansan"
+  },
+  "argus-ansan-singil-saetkkul-overpass-ansan-f7a2b4": {
+    "name": "신길 샛뿔고가",
+    "place": "안산",
+    "sourceName": "Singil Saetkkul Overpass, Ansan"
+  },
+  "argus-ansan-dong-ansan-dangsui-interchange-235008": {
+    "name": "동안산·당수 나들목",
+    "place": "안산",
+    "sourceName": "Dong-Ansan Dangsui Interchange"
+  },
+  "argus-busan-jwacheon-three-way-intersection-1f1c22": {
+    "name": "좌천 삼거리",
+    "place": "부산",
+    "sourceName": "Jwacheon Three-way Intersection"
+  },
+  "argus-busan-yeonsan-intersection-busan-aa9004": {
+    "name": "연산 교차로",
+    "place": "부산",
+    "sourceName": "Yeonsan Intersection, Busan"
+  },
+  "argus-busan-nopo-depot-busan-1452ad": {
+    "name": "노포 차량기지",
+    "place": "부산",
+    "sourceName": "Nopo Depot, Busan"
+  },
+  "argus-busan-dongeui-university-lower-busan-39bc1d": {
+    "name": "동의대학교 아래",
+    "place": "부산",
+    "sourceName": "Dongeui University Lower, Busan"
+  },
+  "argus-busan-dongbang-five-way-junction-busan-62c33c": {
+    "name": "동방 오거리",
+    "place": "부산",
+    "sourceName": "Dongbang Five-way Junction, Busan"
+  },
+  "argus-busan-sajik-sports-complex-busan-f3f61a": {
+    "name": "사직 종합운동장",
+    "place": "부산",
+    "sourceName": "Sajik Sports Complex, Busan"
+  },
+  "argus-busan-wolpyeong-intersection-jeongwan-busan-9adcfb": {
+    "name": "월평 교차로·정관",
+    "place": "부산",
+    "sourceName": "Wolpyeong Intersection, Jeongwan, Busan"
+  },
+  "argus-busan-seokdae-busan-808004": {
+    "name": "석대",
+    "place": "부산",
+    "sourceName": "Seokdae, Busan"
+  },
+  "argus-busan-seobusan-interchange-busan-c4cb45": {
+    "name": "서부산 나들목",
+    "place": "부산",
+    "sourceName": "Seobusan Interchange, Busan"
+  },
+  "argus-busan-jinyang-intersection-busan-8d90e1": {
+    "name": "진양 교차로",
+    "place": "부산",
+    "sourceName": "Jinyang Intersection, Busan"
+  },
+  "argus-busan-wondong-interchange-busan-aa749c": {
+    "name": "원동 나들목",
+    "place": "부산",
+    "sourceName": "Wondong Interchange, Busan"
+  },
+  "argus-busan-gupo-bridge-busan-80e573": {
+    "name": "구포대교",
+    "place": "부산",
+    "sourceName": "Gupo Bridge, Busan"
+  },
+  "argus-busan-gudeok-intersection-busan-63cbcc": {
+    "name": "구덕 교차로",
+    "place": "부산",
+    "sourceName": "Gudeok Intersection, Busan"
+  },
+  "argus-busan-uiseong-road-deokcheon-bb43c8": {
+    "name": "의성로·덕천",
+    "place": "부산",
+    "sourceName": "Uiseong Road, Deokcheon"
+  },
+  "argus-busan-oryun-tunnel-entrance-6f8a85": {
+    "name": "오륜터널 입구",
+    "place": "부산",
+    "sourceName": "Oryun Tunnel Entrance"
+  },
+  "argus-busan-haeundae-fire-station-a3754f": {
+    "name": "해운대소방서",
+    "place": "부산",
+    "sourceName": "Haeundae Fire Station"
+  },
+  "argus-busan-gubyeong-pass-three-way-intersection-dc13df": {
+    "name": "구병고개 삼거리",
+    "place": "부산",
+    "sourceName": "Gubyeong Pass Three-way Intersection"
+  },
+  "argus-busan-gaegeum-toll-gate-northbound-29c4ee": {
+    "name": "개금요금소·북행",
+    "place": "부산",
+    "sourceName": "Gaegeum Toll Gate Northbound"
+  },
+  "argus-busan-hwamyeong-bridge-gimhae-direction-90d07d": {
+    "name": "화명대교·김해 방향",
+    "place": "부산",
+    "sourceName": "Hwamyeong Bridge, Gimhae Direction"
+  },
+  "argus-busan-gwangan-bridge-underpass-entrance-exit-8a09a4": {
+    "name": "광안대교 지하차도 입출구",
+    "place": "부산",
+    "sourceName": "Gwangan Bridge Underpass Entrance Exit"
+  },
+  "argus-busan-nallak-five-way-intersection-busan-920c39": {
+    "name": "난락 오거리",
+    "place": "부산",
+    "sourceName": "Nallak Five-way Intersection, Busan"
+  },
+  "argus-busan-gamman-crossroads-busan-b277d2": {
+    "name": "감만 사거리",
+    "place": "부산",
+    "sourceName": "Gamman Crossroads, Busan"
+  },
+  "argus-busan-vehicle-registration-office-busan-a6855b": {
+    "name": "차량등록사업소",
+    "place": "부산",
+    "sourceName": "Vehicle Registration Office, Busan"
+  },
+  "argus-busan-baekyang-tunnel-2400m-mark-busan-7f5a1d": {
+    "name": "백양터널 2,400미터 지점",
+    "place": "부산",
+    "sourceName": "Baekyang Tunnel 2400m Mark, Busan"
+  },
+  "argus-busan-eulsukkdo-road-3-3c5b5c": {
+    "name": "을숙도대로 3",
+    "place": "부산",
+    "sourceName": "Eulsukkdo Road 3"
+  },
+  "argus-busan-sujeong-tunnel-5th-wharf-150m-716bb5": {
+    "name": "수정터널·5부두 150미터",
+    "place": "부산",
+    "sourceName": "Sujeong Tunnel, 5th Wharf 150m"
+  },
+  "argus-busan-songjeong-bridge-no-1-e7dc5d": {
+    "name": "송정1교",
+    "place": "부산",
+    "sourceName": "Songjeong Bridge No. 1"
+  },
+  "argus-busan-gomeun-tunnel-seokdae-entrance-c42faa": {
+    "name": "고문터널·석대 입구",
+    "place": "부산",
+    "sourceName": "Gomeun Tunnel, Seokdae Entrance"
+  },
+  "argus-busan-garak-interchange-f07554": {
+    "name": "가락 나들목",
+    "place": "부산",
+    "sourceName": "Garak Interchange"
+  },
+  "argus-busan-haeundae-road-gigyeong-technical-high-school-e40170": {
+    "name": "해운대로·기경공업고등학교",
+    "place": "부산",
+    "sourceName": "Haeundae Road, Gigyeong Technical High School"
+  },
+  "argus-busan-dalmaetgil-road-haeundae-restaurant-district-851930": {
+    "name": "달맞이길·해운대 음식점 거리",
+    "place": "부산",
+    "sourceName": "Dalmaetgil Road, Haeundae Restaurant District"
+  },
+  "argus-busan-south-port-tunnel-1-entrance-796d7f": {
+    "name": "남항터널 1 입구",
+    "place": "부산",
+    "sourceName": "South Port Tunnel 1 Entrance"
+  },
+  "argus-busan-dongrae-market-9dd58d": {
+    "name": "동래시장",
+    "place": "부산",
+    "sourceName": "Dongrae Market"
+  },
+  "argus-busan-yeonsan-tunnel-entrance-5fb3e6": {
+    "name": "연산터널 입구",
+    "place": "부산",
+    "sourceName": "Yeonsan Tunnel Entrance"
+  },
+  "argus-busan-sanseong-tunnel-hwamyeong-4800m-46e9e7": {
+    "name": "산성터널·화명 4,800미터",
+    "place": "부산",
+    "sourceName": "Sanseong Tunnel, Hwamyeong, 4800m"
+  },
+  "argus-busan-waseok-underpass-hwamyeong-exit-4b8f65": {
+    "name": "와석지하차도·화명 출구",
+    "place": "부산",
+    "sourceName": "Waseok Underpass, Hwamyeong Exit"
+  },
+  "argus-busan-gwangan-beach-gwangan-ro-intersection-bccb13": {
+    "name": "광안리해수욕장·광안로 교차로",
+    "place": "부산",
+    "sourceName": "Gwangan Beach, Gwangan-ro Intersection"
+  },
+  "argus-busan-minam-station-area-4a5152": {
+    "name": "미남역 주변",
+    "place": "부산",
+    "sourceName": "Minam Station Area"
+  },
+  "argus-busan-bexco-convention-hall-at-centum-city-2aa42d": {
+    "name": "센텀시티 벡스코 컨벤션홀",
+    "place": "부산",
+    "sourceName": "BEXCO Convention Hall at Centum City"
+  },
+  "argus-busan-jangpyeong-tunnel-gamcheon-direction-525m-d21e71": {
+    "name": "장평터널·감천 방향 525미터",
+    "place": "부산",
+    "sourceName": "Jangpyeong Tunnel, Gamcheon direction 525m"
+  },
+  "argus-busan-centum-entrance-busan-d03b4d": {
+    "name": "센텀 입구",
+    "place": "부산",
+    "sourceName": "Centum Entrance, Busan"
+  },
+  "argus-changwon-gapo-geonwoo-apartment-b628bc": {
+    "name": "가포 건우아파트",
+    "place": "창원",
+    "sourceName": "Gapo Geonwoo Apartment"
+  },
+  "argus-changwon-naeseo-sangok-intersection-f02c41": {
+    "name": "내서 상곡 사거리",
+    "place": "창원",
+    "sourceName": "Naeseo Sangok Intersection"
+  },
+  "argus-changwon-dongsin-apartment-changwon-280b80": {
+    "name": "동신아파트",
+    "place": "창원",
+    "sourceName": "Dongsin Apartment, Changwon"
+  },
+  "argus-changwon-myeonggok-square-changwon-d9262c": {
+    "name": "명곡광장",
+    "place": "창원",
+    "sourceName": "Myeonggok Square, Changwon"
+  },
+  "argus-changwon-bukseong-elementary-school-intersection-2e2cf6": {
+    "name": "북성초등학교 사거리",
+    "place": "창원",
+    "sourceName": "Bukseong Elementary School Intersection"
+  },
+  "argus-changwon-samho-square-changwon-de85c2": {
+    "name": "삼호광장",
+    "place": "창원",
+    "sourceName": "Samho Square, Changwon"
+  },
+  "argus-changwon-seokdong-tunnel-changwon-side-39c7d7": {
+    "name": "석동터널·창원 쪽",
+    "place": "창원",
+    "sourceName": "Seokdong Tunnel, Changwon Side"
+  },
+  "argus-changwon-sogyae-square-changwon-f0be26": {
+    "name": "소계광장",
+    "place": "창원",
+    "sourceName": "Sogyae Square, Changwon"
+  },
+  "argus-changwon-anmin-tunnel-intersection-changwon-a1f4d0": {
+    "name": "안민터널 사거리",
+    "place": "창원",
+    "sourceName": "Anmin Tunnel Intersection, Changwon"
+  },
+  "argus-changwon-fish-market-road-changwon-973e21": {
+    "name": "어시장로",
+    "place": "창원",
+    "sourceName": "Fish Market Road, Changwon"
+  },
+  "argus-changwon-changi-daero-yongwon-changwon-98d940": {
+    "name": "창이대로·용원",
+    "place": "창원",
+    "sourceName": "Changi Daero, Yongwon, Changwon"
+  },
+  "argus-changwon-woryeong-square-changwon-446bf1": {
+    "name": "월영광장",
+    "place": "창원",
+    "sourceName": "Woryeong Square, Changwon"
+  },
+  "argus-changwon-jangbok-tunnel-changwon-01c2ed": {
+    "name": "장복터널",
+    "place": "창원",
+    "sourceName": "Jangbok Tunnel, Changwon"
+  },
+  "argus-changwon-jinhae-high-school-edc630": {
+    "name": "진해고등학교",
+    "place": "창원",
+    "sourceName": "Jinhae High School"
+  },
+  "argus-changwon-changwon-city-hall-intersection-42d355": {
+    "name": "창원시청 사거리",
+    "place": "창원",
+    "sourceName": "Changwon City Hall Intersection"
+  },
+  "argus-changwon-pallyong-beoksan-a-intersection-1ad98b": {
+    "name": "팔룡 벽산아파트 사거리",
+    "place": "창원",
+    "sourceName": "Pallyong Beoksan A Intersection"
+  },
+  "argus-changwon-hanwha-techwin-changwon-29976c": {
+    "name": "한화테크윈",
+    "place": "창원",
+    "sourceName": "Hanwha Techwin, Changwon"
+  },
+  "argus-chungju-first-rotary-chungju-45b90f": {
+    "name": "제1로터리",
+    "place": "충주",
+    "sourceName": "First Rotary, Chungju"
+  },
+  "argus-chungju-hoam-avenue-chungju-5c9d75": {
+    "name": "호암대로",
+    "place": "충주",
+    "sourceName": "Hoam Avenue, Chungju"
+  },
+  "argus-chungju-chungju-enterprise-city-enterprise-road-3-a680a7": {
+    "name": "충주기업도시·기업도시3로",
+    "place": "충주",
+    "sourceName": "Chungju Enterprise City, Enterprise Road 3"
+  },
+  "argus-chungju-imguang-intersection-1-chungju-316e5c": {
+    "name": "임광 사거리 1",
+    "place": "충주",
+    "sourceName": "Imguang Intersection 1, Chungju"
+  },
+  "argus-chungju-bonggyeong-intersection-chungju-b11c32": {
+    "name": "봉경 사거리",
+    "place": "충주",
+    "sourceName": "Bonggyeong Intersection, Chungju"
+  },
+  "argus-chungju-yuhan-kimberly-intersection-chungju-22ef73": {
+    "name": "유한킴벌리 사거리",
+    "place": "충주",
+    "sourceName": "Yuhan-Kimberly Intersection, Chungju"
+  },
+  "argus-chungju-chungju-industrial-zone-1-chungju-83e66e": {
+    "name": "충주 제1산업단지",
+    "place": "충주",
+    "sourceName": "Chungju Industrial Zone 1, Chungju"
+  },
+  "argus-daegu-chimsan-bridge-daegu-1beb55": {
+    "name": "침산교",
+    "place": "대구",
+    "sourceName": "Chimsan Bridge, Daegu"
+  },
+  "argus-daegu-gyeongdae-bridge-daegu-2c1a4f": {
+    "name": "경대교",
+    "place": "대구",
+    "sourceName": "Gyeongdae Bridge, Daegu"
+  },
+  "argus-daegu-okpo-junction-0de57c": {
+    "name": "옥포 교차로",
+    "place": "대구",
+    "sourceName": "Okpo Junction"
+  },
+  "argus-daegu-ihyeon-pass-daegu-54848c": {
+    "name": "이현고개",
+    "place": "대구",
+    "sourceName": "Ihyeon Pass, Daegu"
+  },
+  "argus-daegu-innovation-city-yulam-ro-4e1dbf": {
+    "name": "혁신도시·율암로",
+    "place": "대구",
+    "sourceName": "Innovation City, Yulam-ro"
+  },
+  "argus-daegu-siji-high-school-daegu-9e83fb": {
+    "name": "시지고등학교",
+    "place": "대구",
+    "sourceName": "Siji High School, Daegu"
+  },
+  "argus-daegu-seongseo-seo-road-and-walyong-park-e880f6": {
+    "name": "성서서로·와룡공원",
+    "place": "대구",
+    "sourceName": "Seongseo-seo Road and Walyong Park"
+  },
+  "argus-daegu-hwaarang-road-hyomok-dong-d6d675": {
+    "name": "화랑로·효목동",
+    "place": "대구",
+    "sourceName": "Hwaarang Road, Hyomok-dong"
+  },
+  "argus-daegu-wolseong-intersection-daegu-900ac2": {
+    "name": "월성 사거리",
+    "place": "대구",
+    "sourceName": "Wolseong Intersection, Daegu"
+  },
+  "argus-daegu-wondae-intersection-daegu-3726ce": {
+    "name": "원대 사거리",
+    "place": "대구",
+    "sourceName": "Wondae Intersection, Daegu"
+  },
+  "argus-daegu-banyawol-intersection-daegu-a2f74f": {
+    "name": "반야월 사거리",
+    "place": "대구",
+    "sourceName": "Banyawol Intersection, Daegu"
+  },
+  "argus-daegu-daecheon-underground-road-intersection-daegu-bb70d8": {
+    "name": "대천지하차도 사거리",
+    "place": "대구",
+    "sourceName": "Daecheon Underground Road Intersection, Daegu"
+  },
+  "argus-daegu-sanghwa-intersection-daegu-fe4e3a": {
+    "name": "상화 사거리",
+    "place": "대구",
+    "sourceName": "Sanghwa Intersection, Daegu"
+  },
+  "argus-daegu-sangin-greenhill-golf-course-daegu-f18a2b": {
+    "name": "상인 그린힐골프장",
+    "place": "대구",
+    "sourceName": "Sangin Greenhill Golf Course, Daegu"
+  },
+  "argus-daegu-deokcheun-police-station-daegu-1ab117": {
+    "name": "덕천경찰서",
+    "place": "대구",
+    "sourceName": "Deokcheun Police Station, Daegu"
+  },
+  "argus-daegu-bongdeok-road-daegu-28f85f": {
+    "name": "봉덕로",
+    "place": "대구",
+    "sourceName": "Bongdeok Road, Daegu"
+  },
+  "argus-daegu-north-bisan-intersection-daegu-3ae56b": {
+    "name": "북비산 사거리",
+    "place": "대구",
+    "sourceName": "North Bisan Intersection, Daegu"
+  },
+  "argus-daegu-city-hall-intersection-daegu-998a29": {
+    "name": "시청 사거리",
+    "place": "대구",
+    "sourceName": "City Hall Intersection, Daegu"
+  },
+  "argus-daegu-gongpyeong-road-daegu-dc8cf8": {
+    "name": "공평로",
+    "place": "대구",
+    "sourceName": "Gongpyeong Road, Daegu"
+  },
+  "argus-daegu-shinpyeongni-intersection-daegu-adb65a": {
+    "name": "신평리 사거리",
+    "place": "대구",
+    "sourceName": "Shinpyeongni Intersection, Daegu"
+  },
+  "argus-daegu-seoseong-intersection-daegu-d67bd0": {
+    "name": "서성 사거리",
+    "place": "대구",
+    "sourceName": "Seoseong Intersection, Daegu"
+  },
+  "argus-daegu-gyesan-four-way-intersection-daegu-82e366": {
+    "name": "계산 네거리",
+    "place": "대구",
+    "sourceName": "Gyesan Four-way Intersection, Daegu"
+  },
+  "argus-geoje-sangdong-intersection-geoje-d73a85": {
+    "name": "상동 사거리",
+    "place": "거제 (문동동)",
+    "sourceName": "Sangdong Intersection, Geoje"
+  },
+  "argus-geoje-seojung-intersection-geoje-587684": {
+    "name": "서정 사거리",
+    "place": "거제 (거제면)",
+    "sourceName": "Seojung Intersection, Geoje"
+  },
+  "argus-geoje-gwanpo-intersection-jangmok-myeon-219fcc": {
+    "name": "관포 사거리·장목면",
+    "place": "거제 (장목면)",
+    "sourceName": "Gwanpo Intersection, Jangmok-myeon"
+  },
+  "argus-geoje-aju-dae-dong-daneup-aju-dong-47e1fe": {
+    "name": "아주 대동단읍·아주동",
+    "place": "거제 (아주동)",
+    "sourceName": "Aju Dae-dong Daneup, Aju-dong"
+  },
+  "argus-geoje-yangji-rest-stop-yeoncho-myeon-a1a73a": {
+    "name": "양지휴게소·연초면",
+    "place": "거제 (연초면)",
+    "sourceName": "Yangji Rest Stop, Yeoncho-myeon"
+  },
+  "argus-geoje-saedung-tunnel-geoje-53e9a3": {
+    "name": "사등터널",
+    "place": "거제 (사등면)",
+    "sourceName": "Saedung Tunnel, Geoje"
+  },
+  "argus-gimpo-bongseong-ri-intersection-yangchon-92a7c7": {
+    "name": "봉성리 사거리·양촌",
+    "place": "김포",
+    "sourceName": "Bongseong-ri Intersection, Yangchon"
+  },
+  "argus-gimpo-gumbic-water-channel-bridge-54a64d": {
+    "name": "금빛수로교",
+    "place": "김포",
+    "sourceName": "Gumbic Water Channel Bridge"
+  },
+  "argus-gimpo-orani-village-intersection-yangchon-f6af80": {
+    "name": "오라니마을 사거리·양촌",
+    "place": "김포",
+    "sourceName": "Orani Village Intersection, Yangchon"
+  },
+  "argus-gimpo-pungmu-2-bridge-gochon-c978d9": {
+    "name": "풍무2교·고촌",
+    "place": "김포",
+    "sourceName": "Pungmu 2 Bridge, Gochon"
+  },
+  "argus-gimpo-bukbyeon-ic-gimpo-ed2734": {
+    "name": "북변 나들목",
+    "place": "김포",
+    "sourceName": "Bukbyeon IC, Gimpo"
+  },
+  "argus-gimpo-ungok-intersection-yangchon-gimpo-1b819d": {
+    "name": "운곡 사거리·양촌",
+    "place": "김포",
+    "sourceName": "Ungok Intersection, Yangchon, Gimpo"
+  },
+  "argus-gimpo-singok-ic-interchange-gimpo-6b821a": {
+    "name": "신곡 나들목",
+    "place": "김포",
+    "sourceName": "Singok IC Interchange, Gimpo"
+  },
+  "argus-goyang-jayuro-junction-goyang-33d43c": {
+    "name": "자유로 교차로",
+    "place": "고양",
+    "sourceName": "Jayuro Junction, Goyang"
+  },
+  "argus-goyang-shinpyeong-connector-goyang-a1cedd": {
+    "name": "신평 연결로",
+    "place": "고양",
+    "sourceName": "Shinpyeong connector, Goyang"
+  },
+  "argus-goyang-ilsan-underpass-gyeongui-ro-13ab4b": {
+    "name": "일산지하차도·경의로",
+    "place": "고양",
+    "sourceName": "Ilsan Underpass, Gyeongui-ro"
+  },
+  "argus-goyang-madu-1-dong-ilsan-ro-fdcf8e": {
+    "name": "마두1동·일산로",
+    "place": "고양",
+    "sourceName": "Madu 1-dong, Ilsan-ro"
+  },
+  "argus-goyang-samsong-first-church-intersection-079f46": {
+    "name": "삼송제일교회 사거리",
+    "place": "고양",
+    "sourceName": "Samsong First Church Intersection"
+  },
+  "argus-goyang-yongdu-four-way-junction-40c072": {
+    "name": "용두 사거리",
+    "place": "고양",
+    "sourceName": "Yongdu Four-Way Junction"
+  },
+  "argus-goyang-taeguk-martial-arts-hall-goyang-a6e0a5": {
+    "name": "태국무술관",
+    "place": "고양",
+    "sourceName": "Taeguk Martial Arts Hall, Goyang"
+  },
+  "argus-goyang-todang-overpass-neungkok-dong-5aa86b": {
+    "name": "토당고가·능곡동",
+    "place": "고양",
+    "sourceName": "Todang Overpass, Neungkok-dong"
+  },
+  "argus-goyang-dongguk-university-hospital-goyang-1fecb7": {
+    "name": "동국대학교병원",
+    "place": "고양",
+    "sourceName": "Dongguk University Hospital, Goyang"
+  },
+  "argus-goyang-hyangdong-central-avenue-intersection-315ff7": {
+    "name": "향동·중앙대로 교차로",
+    "place": "고양",
+    "sourceName": "Hyangdong, Central Avenue Intersection"
+  },
+  "argus-goyang-ilsan-market-goyang-boulevard-f4d409": {
+    "name": "일산시장·고양대로",
+    "place": "고양",
+    "sourceName": "Ilsan Market, Goyang Boulevard"
+  },
+  "argus-goyang-hwajeon-intersection-goyang-b1c875": {
+    "name": "화전 사거리",
+    "place": "고양",
+    "sourceName": "Hwajeon Intersection, Goyang"
+  },
+  "argus-goyang-doraeul-underpass-goyang-722859": {
+    "name": "도래울지하차도",
+    "place": "고양",
+    "sourceName": "Doraeul Underpass, Goyang"
+  },
+  "argus-goyang-seongsa-ic-2-goyang-49d208": {
+    "name": "성사 나들목 2",
+    "place": "고양",
+    "sourceName": "Seongsa IC-2, Goyang"
+  },
+  "argus-goyang-one-city-area-2-goyang-3cae67": {
+    "name": "원시티 2구역",
+    "place": "고양",
+    "sourceName": "One City Area-2, Goyang"
+  },
+  "argus-goyang-samsong-station-exit-7-68e96f": {
+    "name": "삼송역 7번 출구",
+    "place": "고양",
+    "sourceName": "Samsong Station Exit 7"
+  },
+  "argus-goyang-kintex-intersection-public-plaza-3f3f93": {
+    "name": "킨텍스 사거리·공공광장",
+    "place": "고양",
+    "sourceName": "Kintex Intersection, Public Plaza"
+  },
+  "argus-goyang-ikea-parking-entrance-gwonryul-daero-d4e6e5": {
+    "name": "이케아 주차장 입구·권율대로",
+    "place": "고양",
+    "sourceName": "IKEA Parking Entrance, Gwonryul-daero"
+  },
+  "argus-goyang-hyeoncheon-ic-paju-direction-0bf246": {
+    "name": "현천 나들목·파주 방향",
+    "place": "고양",
+    "sourceName": "Hyeoncheon IC Paju Direction"
+  },
+  "argus-goyang-ilsan-senior-welfare-center-goyang-d69d96": {
+    "name": "일산노인종합복지관",
+    "place": "고양",
+    "sourceName": "Ilsan Senior Welfare Center, Goyang"
+  },
+  "argus-goyang-44-18-ad77f4": {
+    "name": "오금동 44-18",
+    "place": "고양",
+    "sourceName": "오금동44-18"
+  },
+  "argus-gwangju-seobang-intersection-gwangju-b558fd": {
+    "name": "서방 사거리",
+    "place": "광주",
+    "sourceName": "Seobang Intersection, Gwangju"
+  },
+  "argus-gwangju-geumnam-ro-5-ga-station-gwangju-bdf37a": {
+    "name": "금남로5가역",
+    "place": "광주",
+    "sourceName": "Geumnam-ro 5-ga Station, Gwangju"
+  },
+  "argus-gwangju-daeseong-elementary-wolsan-dong-9c524d": {
+    "name": "대성초등학교·월산동",
+    "place": "광주",
+    "sourceName": "Daeseong Elementary, Wolsan-dong"
+  },
+  "argus-gwangju-buk-gu-office-intersection-ab7720": {
+    "name": "북구청 사거리",
+    "place": "광주",
+    "sourceName": "Buk-gu Office Intersection"
+  },
+  "argus-gwangju-hyojuk-dong-gu-be3e9f": {
+    "name": "효죽·동구",
+    "place": "광주",
+    "sourceName": "Hyojuk, Dong-gu"
+  },
+  "argus-gwangju-sangmu-boulevard-at-yeonggwang-tunnel-cb0ef4": {
+    "name": "상무대로·영광터널",
+    "place": "광주",
+    "sourceName": "Sangmu Boulevard at Yeonggwang Tunnel"
+  },
+  "argus-gwangju-sangmu-beodeul-ro-at-gyesu-intersection-ad7da3": {
+    "name": "상무버들로·계수 사거리",
+    "place": "광주",
+    "sourceName": "Sangmu Beodeul-ro at Gyesu Intersection"
+  },
+  "argus-gwangju-bank-of-korea-intersection-gwangju-87a6f5": {
+    "name": "한국은행 사거리",
+    "place": "광주",
+    "sourceName": "Bank of Korea Intersection, Gwangju"
+  },
+  "argus-gwangju-ilgok-district-entrance-gwangju-0e131e": {
+    "name": "일곡지구 입구",
+    "place": "광주",
+    "sourceName": "Ilgok District Entrance, Gwangju"
+  },
+  "argus-gwangju-songjeong-yurim-village-gwangju-5631e2": {
+    "name": "송정 유림마을",
+    "place": "광주",
+    "sourceName": "Songjeong Yurim Village, Gwangju"
+  },
+  "argus-gwangju-yeonje-intersection-gwangju-acd027": {
+    "name": "연제 사거리",
+    "place": "광주",
+    "sourceName": "Yeonje Intersection, Gwangju"
+  },
+  "argus-gwangju-duam-interchange-gwangju-0d9514": {
+    "name": "두암 나들목",
+    "place": "광주",
+    "sourceName": "Duam Interchange, Gwangju"
+  },
+  "argus-gwangju-juwol-road-near-mirae-hospital-78b940": {
+    "name": "주월로·미래병원 인근",
+    "place": "광주",
+    "sourceName": "Juwol Road near Mirae Hospital"
+  },
+  "argus-gwangju-mueung-stadium-intersection-e27b21": {
+    "name": "무응경기장 사거리",
+    "place": "광주",
+    "sourceName": "Mueung Stadium Intersection"
+  },
+  "argus-gwangju-mujaksa-three-way-gwangju-3063c6": {
+    "name": "무작사 삼거리",
+    "place": "광주",
+    "sourceName": "Mujaksa Three-way, Gwangju"
+  },
+  "argus-incheon-seohaedaero-and-yurmok-92230c": {
+    "name": "서해대로·율목",
+    "place": "인천",
+    "sourceName": "Seohaedaero and Yurmok"
+  },
+  "argus-incheon-cheongna-lake-park-south-intersection-dc6984": {
+    "name": "청라호수공원 남측 사거리",
+    "place": "인천",
+    "sourceName": "Cheongna Lake Park South Intersection"
+  },
+  "argus-incheon-songdo-central-park-intersection-4bbdb5": {
+    "name": "송도센트럴파크 사거리",
+    "place": "인천",
+    "sourceName": "Songdo Central Park Intersection"
+  },
+  "argus-incheon-park-hotel-intersection-songdo-43d459": {
+    "name": "송도 파크호텔 사거리",
+    "place": "인천",
+    "sourceName": "Park Hotel Intersection, Songdo"
+  },
+  "argus-incheon-songdo-blue-ocean-golf-club-3f9203": {
+    "name": "송도 블루오션골프클럽",
+    "place": "인천",
+    "sourceName": "Songdo Blue Ocean Golf Club"
+  },
+  "argus-incheon-youngjong-1-dong-eunhasoo-ro-9dbc32": {
+    "name": "영종1동·은하수로",
+    "place": "인천",
+    "sourceName": "Youngjong 1-dong, Eunhasoo Ro"
+  },
+  "argus-incheon-youngjong-do-youngjong-daero-sk-gas-station-276067": {
+    "name": "영종도·영종대로 에스케이주유소",
+    "place": "인천",
+    "sourceName": "Youngjong-do, Youngjong Daero SK Gas Station"
+  },
+  "argus-incheon-cheongna-international-city-gyeongje-ro-e4d167": {
+    "name": "청라국제도시·경제로",
+    "place": "인천",
+    "sourceName": "Cheongna International City, Gyeongje Ro"
+  },
+  "argus-incheon-youngjong-circular-road-mitangeun-park-8bae16": {
+    "name": "영종순환로·미탄근공원",
+    "place": "인천",
+    "sourceName": "Youngjong Circular Road, Mitangeun Park"
+  },
+  "argus-incheon-munhak-sports-complex-main-gate-70c37b": {
+    "name": "문학경기장 정문",
+    "place": "인천",
+    "sourceName": "Munhak Sports Complex Main Gate"
+  },
+  "argus-incheon-ongam-bridge-intersection-incheon-44d165": {
+    "name": "옹암교 사거리",
+    "place": "인천",
+    "sourceName": "Ongam Bridge Intersection, Incheon"
+  },
+  "argus-incheon-haengun-intersection-incheon-c4f082": {
+    "name": "행운 사거리",
+    "place": "인천",
+    "sourceName": "Haengun Intersection, Incheon"
+  },
+  "argus-incheon-seochang-junction-incheon-57a697": {
+    "name": "서창 교차로",
+    "place": "인천",
+    "sourceName": "Seochang Junction, Incheon"
+  },
+  "argus-incheon-jangseungbaeki-intersection-marnasu-dd10c8": {
+    "name": "장승백이 사거리·만수",
+    "place": "인천",
+    "sourceName": "Jangseungbaeki Intersection, Marnasu"
+  },
+  "argus-incheon-west-incheon-interchange-incheon-avenue-343e45": {
+    "name": "서인천 나들목·인천대로",
+    "place": "인천",
+    "sourceName": "West Incheon Interchange, Incheon Avenue"
+  },
+  "argus-incheon-uhyeon-road-sinpo-district-1db622": {
+    "name": "우현로·신포지구",
+    "place": "인천",
+    "sourceName": "Uhyeon Road, Sinpo District"
+  },
+  "argus-incheon-songlim-three-way-junction-23d5c9": {
+    "name": "송림 삼거리",
+    "place": "인천",
+    "sourceName": "Songlim Three-Way Junction"
+  },
+  "argus-incheon-subong-park-entrance-gyeongin-road-1bfd4a": {
+    "name": "수봉공원 입구·경인로",
+    "place": "인천",
+    "sourceName": "Subong Park Entrance, Gyeongin Road"
+  },
+  "argus-incheon-singi-intersection-juan-8512b8": {
+    "name": "신기 사거리·주안",
+    "place": "인천",
+    "sourceName": "Singi Intersection, Juan"
+  },
+  "argus-incheon-terminal-intersection-incheon-0de140": {
+    "name": "터미널 사거리",
+    "place": "인천",
+    "sourceName": "Terminal Intersection, Incheon"
+  },
+  "argus-incheon-jeonjaeul-intersection-incheon-bcb352": {
+    "name": "전재울 사거리",
+    "place": "인천",
+    "sourceName": "Jeonjaeul Intersection, Incheon"
+  },
+  "argus-incheon-bucheon-district-office-intersection-incheon-2e2107": {
+    "name": "부천구청 사거리",
+    "place": "인천",
+    "sourceName": "Bucheon District Office Intersection, Incheon"
+  },
+  "argus-incheon-sipjeong-intersection-incheon-7314a3": {
+    "name": "십정 사거리",
+    "place": "인천",
+    "sourceName": "Sipjeong Intersection, Incheon"
+  },
+  "argus-incheon-gunji-intersection-incheon-8df5ed": {
+    "name": "군지 사거리",
+    "place": "인천",
+    "sourceName": "Gunji Intersection, Incheon"
+  },
+  "argus-incheon-baekseok-bridge-incheon-3b3ea4": {
+    "name": "백석교",
+    "place": "인천",
+    "sourceName": "Baekseok Bridge, Incheon"
+  },
+  "argus-incheon-seongnam-intersection-d22370": {
+    "name": "성남 사거리",
+    "place": "인천",
+    "sourceName": "Seongnam Intersection"
+  },
+  "argus-incheon-jungbong-intersection-034001": {
+    "name": "중봉 사거리",
+    "place": "인천",
+    "sourceName": "Jungbong Intersection"
+  },
+  "argus-incheon-noooji-junction-63151b": {
+    "name": "노오지 교차로",
+    "place": "인천",
+    "sourceName": "Noooji Junction"
+  },
+  "argus-pohang-jungang-ro-five-way-intersection-07a835": {
+    "name": "중앙로 오거리",
+    "place": "포항",
+    "sourceName": "Jungang-ro Five-way Intersection"
+  },
+  "argus-pohang-hyundai-steel-area-pohang-5dd2e1": {
+    "name": "현대제철 주변",
+    "place": "포항",
+    "sourceName": "Hyundai Steel Area, Pohang"
+  },
+  "argus-pohang-heunghae-gokgang-bridge-5d289d": {
+    "name": "흥해 곡강교",
+    "place": "포항",
+    "sourceName": "Heunghae Gokgang Bridge"
+  },
+  "argus-pohang-galvari-pass-intersection-4c6822": {
+    "name": "갈바리재 사거리",
+    "place": "포항",
+    "sourceName": "Galvari Pass Intersection"
+  },
+  "argus-pohang-city-hall-intersection-d26d64": {
+    "name": "시청 사거리",
+    "place": "포항",
+    "sourceName": "City Hall Intersection"
+  },
+  "argus-pohang-donghae-intersection-pohang-972021": {
+    "name": "동해 사거리",
+    "place": "포항",
+    "sourceName": "Donghae Intersection, Pohang"
+  },
+  "argus-pohang-guman-intersection-homigot-10c9e5": {
+    "name": "구만 사거리·호미곶",
+    "place": "포항",
+    "sourceName": "Guman Intersection, Homigot"
+  },
+  "argus-pohang-jukdo-police-box-pohang-e23833": {
+    "name": "죽도파출소",
+    "place": "포항",
+    "sourceName": "Jukdo Police Box, Pohang"
+  },
+  "argus-pohang-yeongil-observation-deck-duho-pohang-7e1a83": {
+    "name": "영일전망대·두호",
+    "place": "포항",
+    "sourceName": "Yeongil Observation Deck, Duho, Pohang"
+  },
+  "argus-pohang-yanghak-saecheonnyeon-avenue-pohang-b159b0": {
+    "name": "양학로·새천년대로",
+    "place": "포항",
+    "sourceName": "Yanghak & Saecheonnyeon Avenue, Pohang"
+  },
+  "argus-pohang-guryongpo-beach-pohang-72a2f8": {
+    "name": "구룡포해수욕장",
+    "place": "포항",
+    "sourceName": "Guryongpo Beach, Pohang"
+  },
+  "argus-pohang-nakcheon-intersection-pohang-dfefe2": {
+    "name": "낙천 사거리",
+    "place": "포항",
+    "sourceName": "Nakcheon Intersection, Pohang"
+  },
+  "argus-pohang-telephone-office-intersection-pohang-c782f9": {
+    "name": "전화국 사거리",
+    "place": "포항",
+    "sourceName": "Telephone Office Intersection, Pohang"
+  },
+  "argus-pohang-daelyeon-intersection-heunghae-9a4607": {
+    "name": "대련 사거리·흥해",
+    "place": "포항",
+    "sourceName": "Daelyeon Intersection, Heunghae"
+  },
+  "argus-pohang-yakjeon-intersection-donghae-128ca8": {
+    "name": "약전 사거리·동해",
+    "place": "포항",
+    "sourceName": "Yakjeon Intersection, Donghae"
+  },
+  "argus-pohang-sotijae-road-heunghae-3600b4": {
+    "name": "소티재로·흥해",
+    "place": "포항",
+    "sourceName": "Sotijae Road, Heunghae"
+  },
+  "argus-pohang-daei-road-daeidong-1627be": {
+    "name": "대이로·대이동",
+    "place": "포항",
+    "sourceName": "Daei Road, Daeidong"
+  },
+  "argus-pohang-donghae-an-road-jecheo-5343a0": {
+    "name": "동해안로·제처",
+    "place": "포항",
+    "sourceName": "Donghae-an Road, Jecheo"
+  },
+  "argus-sejong-urban-information-center-61b784": {
+    "name": "도시정보센터",
+    "place": "세종",
+    "sourceName": "Urban Information Center"
+  },
+  "argus-sejong-buyong-rotary-2c7be3": {
+    "name": "부용로터리",
+    "place": "세종",
+    "sourceName": "Buyong Rotary"
+  },
+  "argus-sejong-daepyeong-underpass-45383a": {
+    "name": "대평지하차도",
+    "place": "세종",
+    "sourceName": "Daepyeong Underpass"
+  },
+  "argus-sejong-geulbeot-school-junction-sejong-6143bb": {
+    "name": "글벗학교 교차로",
+    "place": "세종",
+    "sourceName": "Geulbeot School Junction, Sejong"
+  },
+  "argus-sejong-yongam-junction-yeonseomyeon-f1aebd": {
+    "name": "용암 교차로·연서면",
+    "place": "세종",
+    "sourceName": "Yongam Junction, Yeonseomyeon"
+  },
+  "argus-sejong-wonsusan-mtb-park-junction-sejong-2c0a44": {
+    "name": "원수산 산악자전거공원 교차로",
+    "place": "세종",
+    "sourceName": "Wonsusan MTB Park Junction, Sejong"
+  },
+  "argus-seoul-yongmasan-road-shinnaechayeok-depot-seoul-697b5d": {
+    "name": "용마산로·신내차량기지",
+    "place": "서울",
+    "sourceName": "Yongmasan Road, Shinnaechayeok Depot, Seoul"
+  },
+  "argus-seoul-inner-ring-road-gileum-exit-ramp-seoul-208b96": {
+    "name": "내부순환로·길음 진출로",
+    "place": "서울",
+    "sourceName": "Inner Ring Road, Gileum Exit Ramp, Seoul"
+  },
+  "argus-seoul-namsan-tunnel-2-north-b9368c": {
+    "name": "남산2호터널 북측",
+    "place": "서울",
+    "sourceName": "Namsan Tunnel 2 North"
+  },
+  "argus-seoul-dolgokcheong-station-intersection-a93ffc": {
+    "name": "돌곶이역 사거리",
+    "place": "서울",
+    "sourceName": "Dolgokcheong Station Intersection"
+  },
+  "argus-seoul-sookdae-station-entrance-seoul-6c3785": {
+    "name": "숙대입구역",
+    "place": "서울",
+    "sourceName": "Sookdae Station Entrance, Seoul"
+  },
+  "argus-seoul-hwallangdae-intersection-seoul-f0c8f7": {
+    "name": "화랑대 사거리",
+    "place": "서울",
+    "sourceName": "Hwallangdae Intersection, Seoul"
+  },
+  "argus-seoul-suseo-interchange-seoul-5a89f1": {
+    "name": "수서 나들목",
+    "place": "서울",
+    "sourceName": "Suseo Interchange, Seoul"
+  },
+  "argus-seoul-namsan-hanok-village-29d50d": {
+    "name": "남산한옥마을",
+    "place": "서울",
+    "sourceName": "Namsan Hanok Village"
+  },
+  "argus-seoul-seongsu-bridge-north-gangbyeon-road-f456e7": {
+    "name": "성수대교 북단·강변북로",
+    "place": "서울",
+    "sourceName": "Seongsu Bridge North, Gangbyeon Road"
+  },
+  "argus-seoul-shinoe-interchange-832e90": {
+    "name": "신외 나들목",
+    "place": "서울",
+    "sourceName": "Shinoe Interchange"
+  },
+  "argus-seoul-jamsil-bridge-olympic-road-2ac3a5": {
+    "name": "잠실대교·올림픽대로",
+    "place": "서울",
+    "sourceName": "Jamsil Bridge Olympic Road"
+  },
+  "argus-seoul-seoul-innovation-park-77738e": {
+    "name": "서울혁신파크",
+    "place": "서울",
+    "sourceName": "Seoul Innovation Park"
+  },
+  "argus-seoul-yale-high-school-seorung-road-2aae8f": {
+    "name": "예일고등학교·서오릉로",
+    "place": "서울",
+    "sourceName": "Yale High School, Seorung Road"
+  },
+  "argus-seoul-shinseol-rotary-0263b4": {
+    "name": "신설로터리",
+    "place": "서울",
+    "sourceName": "Shinseol Rotary"
+  },
+  "argus-seoul-cheonggyecheon-road-myeongdong-f52bb6": {
+    "name": "청계천로·명동",
+    "place": "서울",
+    "sourceName": "Cheonggyecheon Road, Myeongdong"
+  },
+  "argus-seoul-wangsimni-station-seoul-1e3df5": {
+    "name": "왕십리역",
+    "place": "서울",
+    "sourceName": "Wangsimni Station, Seoul"
+  },
+  "argus-seoul-sanggyesan-primary-school-entrance-3565b3": {
+    "name": "상계산초등학교 입구",
+    "place": "서울",
+    "sourceName": "Sanggyesan Primary School Entrance"
+  },
+  "argus-seoul-dongho-bridge-north-dongho-ro-9c0a0c": {
+    "name": "동호대교 북단·동호로",
+    "place": "서울",
+    "sourceName": "Dongho Bridge North, Dongho-ro"
+  },
+  "argus-seoul-ogeum-bridge-west-anyang-stream-800ff4": {
+    "name": "오금교 서측·안양천",
+    "place": "서울",
+    "sourceName": "Ogeum Bridge West, Anyang Stream"
+  },
+  "argus-seoul-dong-1-ro-underpass-seoul-50b308": {
+    "name": "동일로 지하차도",
+    "place": "서울",
+    "sourceName": "Dong 1-ro Underpass, Seoul"
+  },
+  "argus-seoul-anam-five-way-intersection-seoul-6b0a47": {
+    "name": "안암 오거리",
+    "place": "서울",
+    "sourceName": "Anam Five-way Intersection, Seoul"
+  },
+  "argus-seoul-chang-dong-bridge-b74dfc": {
+    "name": "창동교",
+    "place": "서울",
+    "sourceName": "Chang-dong Bridge"
+  },
+  "argus-seoul-banghak-four-way-junction-fce2fa": {
+    "name": "방학 사거리",
+    "place": "서울",
+    "sourceName": "Banghak Four-way Junction"
+  },
+  "argus-seoul-gyeongin-2-underpass-fdd237": {
+    "name": "경인2지하차도",
+    "place": "서울",
+    "sourceName": "Gyeongin 2 Underpass"
+  },
+  "argus-seoul-danggok-intersection-seoul-2d6b33": {
+    "name": "당곡 사거리",
+    "place": "서울",
+    "sourceName": "Danggok Intersection, Seoul"
+  },
+  "argus-seoul-mokdong-interchange-seoul-fb2175": {
+    "name": "목동 나들목",
+    "place": "서울",
+    "sourceName": "Mokdong Interchange, Seoul"
+  },
+  "argus-seoul-boramae-station-seoul-a9e894": {
+    "name": "보라매역",
+    "place": "서울",
+    "sourceName": "Boramae Station, Seoul"
+  },
+  "argus-seoul-jungnang-bridge-seoul-5ac5cc": {
+    "name": "중랑교",
+    "place": "서울",
+    "sourceName": "Jungnang Bridge, Seoul"
+  },
+  "argus-seoul-samsung-station-seoul-b435c9": {
+    "name": "삼성역",
+    "place": "서울",
+    "sourceName": "Samsung Station, Seoul"
+  },
+  "argus-seoul-gileum-ramp-inner-ring-road-53fcc2": {
+    "name": "길음 진출입로·내부순환로",
+    "place": "서울",
+    "sourceName": "Gileum Ramp, Inner Ring Road"
+  },
+  "argus-seoul-sungsu-bridge-south-junction-3d85be": {
+    "name": "성수대교 남단 교차로",
+    "place": "서울",
+    "sourceName": "Sungsu Bridge South Junction"
+  },
+  "argus-seoul-donggyo-dong-three-way-junction-b1bf1f": {
+    "name": "동교동 삼거리",
+    "place": "서울",
+    "sourceName": "Donggyo-dong Three-way Junction"
+  },
+  "argus-seoul-gwanghungchang-station-seoul-38f8cd": {
+    "name": "광흥창역",
+    "place": "서울",
+    "sourceName": "Gwanghungchang Station, Seoul"
+  },
+  "argus-seoul-yeouido-park-seoul-b49925": {
+    "name": "여의도공원",
+    "place": "서울",
+    "sourceName": "Yeouido Park, Seoul"
+  },
+  "argus-seoul-gunja-bridge-seoul-626090": {
+    "name": "군자교",
+    "place": "서울",
+    "sourceName": "Gunja Bridge, Seoul"
+  },
+  "argus-seoul-oryun-intersection-seoul-f5c4f5": {
+    "name": "오륜 사거리",
+    "place": "서울",
+    "sourceName": "Oryun Intersection, Seoul"
+  },
+  "argus-seoul-oryu-interchange-seoul-c81fdf": {
+    "name": "오류 나들목",
+    "place": "서울",
+    "sourceName": "Oryu Interchange, Seoul"
+  },
+  "argus-seoul-sangil-interchange-seoul-646eac": {
+    "name": "상일 나들목",
+    "place": "서울",
+    "sourceName": "Sangil Interchange, Seoul"
+  },
+  "argus-seoul-hyungchung-road-seoul-dbb4b3": {
+    "name": "현충로",
+    "place": "서울",
+    "sourceName": "Hyungchung Road, Seoul"
+  },
+  "argus-seoul-dongho-bridge-south-olympic-boulevard-016595": {
+    "name": "동호대교 남단·올림픽대로",
+    "place": "서울",
+    "sourceName": "Dongho Bridge South, Olympic Boulevard"
+  },
+  "argus-seoul-wolgok-ramp-e0b1bd": {
+    "name": "월곡 진출입로",
+    "place": "서울",
+    "sourceName": "Wolgok Ramp"
+  },
+  "argus-seoul-sanggyeok-apartment-complex-seoul-87bd8f": {
+    "name": "상계역 아파트단지",
+    "place": "서울",
+    "sourceName": "Sanggyeok Apartment Complex, Seoul"
+  },
+  "argus-seoul-guro-interchange-6f9d6f": {
+    "name": "구로 나들목",
+    "place": "서울",
+    "sourceName": "Guro Interchange"
+  },
+  "argus-seoul-jamsil-olympic-stadium-olympic-road-64ecd2": {
+    "name": "잠실종합운동장·올림픽대로",
+    "place": "서울",
+    "sourceName": "Jamsil Olympic Stadium, Olympic Road"
+  },
+  "argus-seoul-bokjeong-station-seongnam-road-5cd53b": {
+    "name": "복정역·성남대로",
+    "place": "서울",
+    "sourceName": "Bokjeong Station, Seongnam Road"
+  },
+  "argus-seoul-national-cemetery-seoul-17fada": {
+    "name": "국립현충원",
+    "place": "서울",
+    "sourceName": "National Cemetery, Seoul"
+  },
+  "argus-seoul-national-assembly-seoul-660c58": {
+    "name": "국회의사당",
+    "place": "서울",
+    "sourceName": "National Assembly, Seoul"
+  },
+  "argus-seoul-banghwa-bridge-south-olympic-boulevard-8f0a35": {
+    "name": "방화대교 남단·올림픽대로",
+    "place": "서울",
+    "sourceName": "Banghwa Bridge South, Olympic Boulevard"
+  },
+  "argus-seoul-gayang-bridge-to-nanji-ic-sangam-ee9fb0": {
+    "name": "가양대교~난지 나들목·상암",
+    "place": "서울",
+    "sourceName": "Gayang Bridge to Nanji IC, Sangam"
+  },
+  "argus-seoul-myeongdong-station-toegyero-591350": {
+    "name": "명동역·퇴계로",
+    "place": "서울",
+    "sourceName": "Myeongdong Station, Toegyero"
+  },
+  "argus-seoul-daesin-ramp-sinchon-e14ce9": {
+    "name": "대신 진출입로·신촌",
+    "place": "서울",
+    "sourceName": "Daesin Ramp, Sinchon"
+  },
+  "argus-seoul-cheongdam-bridge-north-approach-02f010": {
+    "name": "청담대교 북단 진입로",
+    "place": "서울",
+    "sourceName": "Cheongdam Bridge North Approach"
+  },
+  "argus-seoul-gwanghwamun-plaza-ad5471": {
+    "name": "광화문광장",
+    "place": "서울",
+    "sourceName": "Gwanghwamun Plaza"
+  },
+  "argus-seoul-walkerhill-hotel-seoul-c28be2": {
+    "name": "워커힐호텔",
+    "place": "서울",
+    "sourceName": "Walkerhill Hotel, Seoul"
+  },
+  "argus-seoul-wolleung-ic-to-hawolkok-96fd46": {
+    "name": "월릉 나들목~하월곡",
+    "place": "서울",
+    "sourceName": "Wolleung IC to Hawolkok"
+  },
+  "argus-seoul-dongbu-expressway-at-seongnae-dong-1f9a2e": {
+    "name": "동부간선도로·성내동",
+    "place": "서울",
+    "sourceName": "Dongbu Expressway at Seongnae-dong"
+  },
+  "argus-seoul-hyochang-park-station-7e1b96": {
+    "name": "효창공원앞역",
+    "place": "서울",
+    "sourceName": "Hyochang Park Station"
+  },
+  "argus-seoul-hongeun-ramp-secheckjeong-ro-64deac": {
+    "name": "홍은 진출입로·세검정로",
+    "place": "서울",
+    "sourceName": "Hongeun Ramp, Secheckjeong-ro"
+  },
+  "argus-seoul-seocho-3-dong-intersection-897853": {
+    "name": "서초3동 사거리",
+    "place": "서울",
+    "sourceName": "Seocho 3-dong Intersection"
+  },
+  "argus-seoul-taereung-entrance-station-6c64a7": {
+    "name": "태릉입구역",
+    "place": "서울",
+    "sourceName": "Taereung Entrance Station"
+  },
+  "argus-seoul-gaewhwa-intersection-seoul-8d491a": {
+    "name": "개화 사거리",
+    "place": "서울",
+    "sourceName": "Gaewhwa Intersection, Seoul"
+  },
+  "argus-seoul-wirye-2-wirye-new-city-749b55": {
+    "name": "위례신도시 2",
+    "place": "서울",
+    "sourceName": "Wirye 2, Wirye New City"
+  },
+  "argus-ulsan-d49475": {
+    "name": "신두왕사거리(개산교)",
+    "place": "울산 (남구)",
+    "sourceName": "신두왕사거리(개산교)"
+  },
+  "argus-ulsan-896df2": {
+    "name": "가대구회관(달천)",
+    "place": "울산 (북구)",
+    "sourceName": "가대구회관(달천)"
+  },
+  "argus-ulsan-6afd09": {
+    "name": "현대고앞",
+    "place": "울산 (동구)",
+    "sourceName": "현대고앞"
+  },
+  "argus-ulsan-284af2": {
+    "name": "염포삼거리(남목)",
+    "place": "울산 (북구)",
+    "sourceName": "염포삼거리(남목)"
+  },
+  "argus-ulsan-f72b03": {
+    "name": "말미하부",
+    "place": "울산 (중구)",
+    "sourceName": "말미하부"
+  },
+  "argus-ulsan-fc2b97": {
+    "name": "진하해수욕장",
+    "place": "울산 (울주군)",
+    "sourceName": "진하해수욕장"
+  },
+  "argus-ulsan-4-55d8e6": {
+    "name": "감나무진사거리(두왕4)",
+    "place": "울산 (남구)",
+    "sourceName": "감나무진사거리(두왕4)"
+  },
+  "argus-ulsan-d31cd2": {
+    "name": "원지삼거리",
+    "place": "울산 (북구)",
+    "sourceName": "원지삼거리"
+  },
+  "argus-ulsan-r-c3a77f": {
+    "name": "공업탑로터리(봉월로)",
+    "place": "울산 (남구)",
+    "sourceName": "공업탑R(봉월로)"
+  },
+  "argus-ulsan-95cb48": {
+    "name": "태화교하부",
+    "place": "울산 (남구)",
+    "sourceName": "태화교하부"
+  },
+  "argus-ulsan-3-cd5e49": {
+    "name": "와와3(국가정원교)",
+    "place": "울산 (남구)",
+    "sourceName": "와와3(국가정원교)"
+  },
+  "argus-ulsan-e41b7e": {
+    "name": "백천교(구영)",
+    "place": "울산 (울주군)",
+    "sourceName": "백천교(구영)"
+  },
+  "argus-ulsan-9561ff": {
+    "name": "반구사거리",
+    "place": "울산 (중구)",
+    "sourceName": "반구사거리"
+  },
+  "argus-ulsan-53b96c": {
+    "name": "번영교북단",
+    "place": "울산 (중구)",
+    "sourceName": "번영교북단"
+  },
+  "argus-ulsan-ic-dd32e4": {
+    "name": "성안나들목(이예로)",
+    "place": "울산 (북구)",
+    "sourceName": "성안IC(이예로)"
+  },
+  "argus-ulsan-5c7b6c": {
+    "name": "오뚜기식품앞",
+    "place": "울산 (울주군)",
+    "sourceName": "오뚜기식품앞"
+  },
+  "argus-ulsan-24541f": {
+    "name": "작천정삼거리",
+    "place": "울산 (울주군)",
+    "sourceName": "작천정삼거리"
+  },
+  "argus-ulsan-f7343c": {
+    "name": "다운터널",
+    "place": "울산 (중구)",
+    "sourceName": "다운터널"
+  },
+  "argus-ulsan-4-28037a": {
+    "name": "상개삼거리(두왕4)",
+    "place": "울산 (남구)",
+    "sourceName": "상개삼거리(두왕4)"
+  },
+  "argus-ulsan-1474bc": {
+    "name": "효문사거리(내부)",
+    "place": "울산 (북구)",
+    "sourceName": "효문사거리(내부)"
+  },
+  "argus-ulsan-fb2505": {
+    "name": "번영사거리",
+    "place": "울산 (남구)",
+    "sourceName": "번영사거리"
+  },
+  "argus-ulsan-b8dd67": {
+    "name": "학성공원교차로",
+    "place": "울산 (중구)",
+    "sourceName": "학성공원교차로"
+  },
+  "argus-ulsan-487add": {
+    "name": "번영교남단",
+    "place": "울산 (남구)",
+    "sourceName": "번영교남단"
+  },
+  "argus-ulsan-c6ca6d": {
+    "name": "복산육거리(병영)",
+    "place": "울산 (중구)",
+    "sourceName": "복산육거리(병영)"
+  },
+  "argus-ulsan-r-3651d0": {
+    "name": "서동로터리(중구청)",
+    "place": "울산 (중구)",
+    "sourceName": "서동R(중구청)"
+  },
+  "argus-ulsan-4-b6ad34": {
+    "name": "방어진4·일산해수욕장",
+    "place": "울산 (동구)",
+    "sourceName": "방어진4_일산해수욕장"
+  },
+  "argus-ulsan-95cf03": {
+    "name": "사곡천·원유곡",
+    "place": "울산 (중구)",
+    "sourceName": "사곡천_원유곡"
+  },
+  "argus-ulsan-0cbe1a": {
+    "name": "효성금속앞",
+    "place": "울산 (울주군)",
+    "sourceName": "효성금속앞"
+  },
+  "argus-wonju-chiakro-and-wonju-gyo-intersection-d8e682": {
+    "name": "치악로·원주교 교차로",
+    "place": "원주",
+    "sourceName": "Chiakro and Wonju-gyo Intersection"
+  },
+  "argus-wonju-wonju-station-intersection-ff5486": {
+    "name": "원주역 사거리",
+    "place": "원주",
+    "sourceName": "Wonju Station Intersection"
+  },
+  "argus-wonju-homeplus-intersection-wonju-5c3e6d": {
+    "name": "홈플러스 사거리",
+    "place": "원주",
+    "sourceName": "Homeplus Intersection, Wonju"
+  },
+  "argus-wonju-gangbyeon-road-wonju-innovation-city-97820f": {
+    "name": "강변로·원주혁신도시",
+    "place": "원주",
+    "sourceName": "Gangbyeon Road, Wonju Innovation City"
+  },
+  "argus-wonju-manjong-intersection-wonju-67644b": {
+    "name": "만종 사거리",
+    "place": "원주",
+    "sourceName": "Manjong Intersection, Wonju"
+  },
+  "argus-wonju-roanoke-intersection-wonju-1f66c8": {
+    "name": "로아노크 사거리",
+    "place": "원주",
+    "sourceName": "Roanoke Intersection, Wonju"
+  },
+  "argus-wonju-mirror-pond-intersection-wonju-9ac505": {
+    "name": "거울못 사거리",
+    "place": "원주",
+    "sourceName": "Mirror Pond Intersection, Wonju"
+  },
+  "argus-wonju-hwangsae-intersection-wonju-fea8f5": {
+    "name": "황새 사거리",
+    "place": "원주",
+    "sourceName": "Hwangsae Intersection, Wonju"
+  }
+}

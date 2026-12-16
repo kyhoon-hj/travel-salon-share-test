@@ -1,0 +1,271 @@
+{
+  "importedAt": "2026-11-18T05:49:38.499111+00:00",
+  "sources": [
+    {
+      "id": "15021141",
+      "name": "전국관광지정보표준데이터",
+      "nameKey": "TRRSRT_NM",
+      "storyKey": "TRRSRT_INTRCN",
+      "raw": 897,
+      "accepted": 748,
+      "sha256": "abbc603bdc0206699f0cb1deacfbad83bfb67a706a1fd0ddc1fbd68668da803c"
+    },
+    {
+      "id": "15017323",
+      "name": "전국박물관미술관정보표준데이터",
+      "nameKey": "FCLTY_NM",
+      "storyKey": "FCLTY_INTRCN",
+      "raw": 1070,
+      "accepted": 1021,
+      "sha256": "5d143539a66f5302572eff592f54a7fbed3ed75eb9d1b7f1ff03ad70dd3085e9"
+    },
+    {
+      "id": "15021147",
+      "name": "전국향토유산표준데이터",
+      "nameKey": "RELICS_NM",
+      "storyKey": "RELICS_INTRCN",
+      "raw": 4307,
+      "accepted": 2429,
+      "sha256": "76f732f6f3cbc293efb389b3ba7083ecac2119a251094b62452fc289fa709ac7"
+    }
+  ],
+  "total": 12262,
+  "domestic": 8042,
+  "overseas": 4220,
+  "countries": 188,
+  "duplicatesRemoved": 94,
+  "internationalSource": "https://www.wikidata.org/wiki/Property:P757",
+  "internationalLicense": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+  "notes": "국내 읍·면·동은 제공된 주소 기준. 해외는 세계유산 ID를 가진 대표 항목의 좌표로 범위 전체를 뜻하지 않음. 좌표 누락·이동 가능한 유물·무형유산 제외. 추가 관광지는 세계유산 지정을 의미하지 않음. 학교·박물관·사찰 등의 실제 개방 여부는 공식 안내 확인.",
+  "expansion": {
+    "date": "2026-11-17",
+    "before": 5472,
+    "added": 5468,
+    "sources": [
+      {
+        "id": "15012890",
+        "name": "전국도시공원정보표준데이터",
+        "nameKey": "PARK_NM",
+        "storyKey": "travelStory",
+        "raw": 18376,
+        "accepted": 2491,
+        "sha256": "ce14147d999146bb8e25056944317656708ba966a87ac5686816336072f9f2ef"
+      },
+      {
+        "id": "15013111",
+        "name": "전국자연휴양림표준데이터",
+        "nameKey": "RCRFRST_NM",
+        "storyKey": "travelStory",
+        "raw": 186,
+        "accepted": 170,
+        "sha256": "f5bf6fe36b5a98e7027822510a1d5705dba97f00bacc329669535b09c57041e6"
+      },
+      {
+        "key": "signature-2",
+        "name": "Wikidata 절·사찰",
+        "raw": 12,
+        "accepted": 10,
+        "sha256": "04486437516befc2c2c1c4f0866acf3187a319efb1978430b909dcb79048ed5e"
+      },
+      {
+        "key": "signature-5",
+        "name": "Wikidata 고궁·유산",
+        "raw": 12,
+        "accepted": 11,
+        "sha256": "7b0709aadcbcc58b33b580acb14de775ea401416eb5ea70053af62784242a666"
+      },
+      {
+        "key": "signature-3",
+        "name": "Wikidata 학교",
+        "raw": 8,
+        "accepted": 8,
+        "sha256": "8ca2cc6a1b8731d86cd42cbccab4c11f6ceda73bde17196460bf5973754c406e"
+      },
+      {
+        "key": "signature-4",
+        "name": "Wikidata 산",
+        "raw": 22,
+        "accepted": 20,
+        "sha256": "4bfb7158148932216b02cdb430dccc757233b4d01869a73062cb5ae25b76e7c5"
+      },
+      {
+        "key": "signature-0",
+        "name": "Wikidata 공원·호수",
+        "raw": 15,
+        "accepted": 13,
+        "sha256": "96678ab6a6d2e1b1545586cb28ea703c29954a68e053e62d5b46c36e05544d8e"
+      },
+      {
+        "key": "signature-1",
+        "name": "Wikidata 랜드마크",
+        "raw": 14,
+        "accepted": 14,
+        "sha256": "27fd427bf14222393ebc9563831d11c22aa93e82c6a5083711bbc808134bb907"
+      },
+      {
+        "key": "temples",
+        "name": "Wikidata 절·사찰",
+        "raw": 173,
+        "accepted": 171,
+        "sha256": "fda17e4ed3f7f676c5160e069fa0385cc099072afb58fdeafb5f8f2ff67fc6c1"
+      },
+      {
+        "key": "castles",
+        "name": "Wikidata 고궁·유산",
+        "raw": 891,
+        "accepted": 865,
+        "sha256": "c6829afd78bcd9ce5034811518ed77df31f5cc04b877a4d385a82139cd0e5d51"
+      },
+      {
+        "key": "universities",
+        "name": "Wikidata 학교",
+        "raw": 300,
+        "accepted": 293,
+        "sha256": "5d920bd8fa5cb883c1c4ccfd140cc7db54bcee49ae334b9a142120af9e803641"
+      },
+      {
+        "key": "parks",
+        "name": "Wikidata 공원·호수",
+        "raw": 465,
+        "accepted": 446,
+        "sha256": "ab6024fe6f27b8aab20f3015f7f3db46490b590c421db36700c6ada756f1dfad"
+      },
+      {
+        "key": "beaches",
+        "name": "Wikidata 해변",
+        "raw": 44,
+        "accepted": 40,
+        "sha256": "c5d8c087abc53ce792ea966a265e57d75b343ce9b72cafc08759b7f2a5e7de49"
+      },
+      {
+        "key": "museums",
+        "name": "Wikidata 박물관·미술관",
+        "raw": 1018,
+        "accepted": 953,
+        "sha256": "84b735b32dc2e7e08f29c24ada317ff493ff3e4556519c7d62fbebe22f5d2206"
+      },
+      {
+        "key": "landmarks",
+        "name": "Wikidata 랜드마크",
+        "raw": 330,
+        "accepted": 299,
+        "sha256": "5a56123ad8608f96e38f334a5d2a0592043f08efb6bd27ed6799c2df23676717"
+      }
+    ],
+    "failedQueries": [
+      {
+        "key": "mountains",
+        "category": "산",
+        "types": [
+          "Q8502"
+        ],
+        "minimum": 8,
+        "limit": 1800,
+        "error": "The operation was aborted due to timeout"
+      }
+    ],
+    "selection": "공원 30,000㎡ 이상 또는 문화·역사·수변·생태·체육공원 10,000㎡ 이상. 어린이·소공원 제외. 해외는 한글 이름, 실제 좌표, 국가가 확인된 공개 항목. 위키백과 언어판 연결 수는 표시 우선순위용이며 이용자 추천 수가 아님.",
+    "noCoordinates": "전국명산표준데이터 204행은 좌표가 없어 신규 마커에 사용하지 않음.",
+    "canonicalIdsPreserved": true
+  },
+  "publicPlaces": {
+    "before": 10940,
+    "added": 1270,
+    "libraries": 1258,
+    "curated": 13,
+    "uiwangBefore": 20,
+    "uiwang": 33,
+    "librarySource": {
+      "id": "15013109",
+      "name": "전국도서관표준데이터",
+      "nameKey": "LBRRY_NM",
+      "storyKey": "travelStory"
+    },
+    "railSource": {
+      "sha256": "8a470b29bc8d7f1d562febf4228378dfdd8fc17c2d6a54c926fb1a37b43abb9d",
+      "bytes": 71703169,
+      "encoding": "utf-8-sig",
+      "columns": [
+        "시군구코드",
+        "시군구명",
+        "주요역",
+        "주변역1",
+        "주변역2",
+        "주변역3",
+        "주변역4",
+        "주변역5",
+        "대분류",
+        "중분류",
+        "기준연도",
+        "문화시설별ID",
+        "대분류명",
+        "중분류명",
+        "시설명",
+        "시설위도",
+        "시설경도",
+        "추가설명"
+      ],
+      "selected": 673,
+      "types": {
+        "문화시설_극장_어린이": 1,
+        "문화시설_과학관_어린이": 11,
+        "무장애장소_실내": 14,
+        "무장애장소": 16,
+        "문화시설_전시관_나혼자": 18,
+        "편의시설_교통수단_자전거": 97,
+        "편의시설_수유실": 12,
+        "": 27,
+        "문화시설_놀이터_실내": 22,
+        "문화시설_박물관_나혼자": 7,
+        "문화시설_도서관_나혼자": 23,
+        "문화시설_극장": 1,
+        "편의시설_DT": 4,
+        "자연_가로수길": 33,
+        "자연_보호수": 8,
+        "자연_공원": 195,
+        "독서컨설팅": 1,
+        "관광지/지역호수/저수지": 1,
+        "관광지/지역사찰": 15,
+        "관광지/토속/특산물/기념품매장": 5,
+        "관광지/식물원": 2,
+        "관광지/테마공원/대형놀이공원": 1,
+        "관광지/일반유원지/일반놀이공원": 1,
+        "관광지/일반관광지": 3,
+        "관광지/관광농원/허브마을": 2,
+        "관광지/먹거리/패션거리": 2,
+        "관광지/지역축제": 2,
+        "관광지/유명사찰": 1,
+        "관광지/휴양림/수목원": 1,
+        "문화시설_극장_자동차": 1,
+        "자연_야영장_자동차": 3,
+        "자연_휴양림": 4,
+        "문화시설_키즈카페": 2,
+        "쇼핑시설_장난감": 1,
+        "편의시설_화장실": 7,
+        "문화시설_보호구역": 2,
+        "무장애장소_실외": 2,
+        "쇼핑시설_전통시장": 1,
+        "문화시설_복지_시니어": 2,
+        "중고서점": 6,
+        "도깨비시장": 2,
+        "부곡도깨비시장": 112,
+        "부곡도깨비시장상인회": 1,
+        "부곡 도깨비 시장": 1
+      }
+    },
+    "selection": "공공·어린이도서관만 포함. 동일 도서관의 열람실/자료실 병합. 의왕시 관광 안내와 기관 공식 안내로 선별한 장소만 추가. 원본 ID·좌표 보존; 기존 철도박물관 표시 좌표만 공식 데이터로 보정.",
+    "libraryHash": "ad448bd6ba87e4a5e7560fd323aa6802d89bcfb370401f5665a2f30b938dcbc3"
+  },
+  "gyeonggiHeritageExpansion": {
+    "heritage": 18,
+    "railbike": 1,
+    "heritageSource": "https://www.khs.go.kr/cha/SearchKindOpenapiList.do",
+    "railCoordinateSource": "https://www.data.go.kr/data/15106030/fileData.do"
+  },
+  "domesticPhotoSpots": {
+    "newPlaces": 33,
+    "existingPlaces": 14,
+    "total": 47,
+    "provinces": 17
+  }
+}

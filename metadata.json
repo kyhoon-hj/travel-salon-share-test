@@ -1,0 +1,6 @@
+{
+  "name": "여행샬롱",
+  "description": "대한민국 3D 실사 지도 위에 내 폰 사진의 EXIF 위치와 이동 타임라인을 연결하고, 특정 지역 공유 마커와 랜드마크 사진을 서로 공유하는 여행 정보 앱입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

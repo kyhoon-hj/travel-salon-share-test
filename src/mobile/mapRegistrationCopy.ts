@@ -1,0 +1,73 @@
+import {REGISTERED_PLACE_LABELS, type RegisteredPlaceKind} from './registeredPlaces';
+import type {TravelLanguage} from './travelPreferences';
+
+export const registeredPlaceNames = {
+  ko:REGISTERED_PLACE_LABELS,
+  en:{sight:'Sight',food:'Food spot',event:'Community event',festival:'Festival',other:'Other'},
+  ja:{sight:'観光名所',food:'グルメ',event:'交流イベント',festival:'祭り・催し',other:'その他'},
+  'zh-Hans':{sight:'景点',food:'美食',event:'社区活动',festival:'节庆',other:'其他'},
+  'zh-Hant':{sight:'景點',food:'美食',event:'社群活動',festival:'節慶',other:'其他'},
+} satisfies Record<TravelLanguage,Record<RegisteredPlaceKind,string>>;
+
+export const mapRegistrationCopy = {
+  ko:{
+    add:'지도에 추가',entry:'사진·장소·매장 등록',register:'장소 등록',types:'명소 · 맛집 · 행사 · 이벤트',
+    choose:'등록할 위치를 골라요',pin:'배치할 깃발',pinHint:'깃발을 옮기거나 지도에서 원하는 곳을 눌러 주세요.',confirm:'이 위치에 장소 등록',cancel:'취소',
+    type:'장소 유형',name:'장소 이름',nameHint:'지도에 표시할 이름',intro:'소개',introHint:'추천 이유나 방문 팁을 남겨 보세요. (선택)',
+    removePhoto:'사진 빼기',photoError:'보관한 사진을 열지 못했어요.',visibility:'공개 범위',scope:'사진 지도 범위',private:'나만 보기',mine:'내 지도',shared:'공유 지도',
+    checking:'공유에 필요한 포인트를 확인하고 있어요.',offline:'공유 지도에 연결할 수 없어요. 내 지도에 저장할 수 있어요.',
+    publicInfo:'장소 이름, 정확한 위치, 소개와 첨부한 사진이 누구에게나 공개돼요.',balance:(n:string)=>`보유 ${n}P`,low:'포인트가 부족해요.',privateInfo:'이 기기에만 저장돼요. 포인트가 들지 않아요.',
+    save:'내 지도에 저장',publish:(n:string)=>`${n}P로 공유하기`,saved:'내 지도에 장소를 저장했어요.',published:'공유 지도에 장소를 올렸어요.',shareError:'장소를 공유하지 못했어요. 잠시 후 다시 시도해 주세요.',saveError:'이 기기에 기록을 저장하지 못했어요.',
+    deleteAsk:'내 지도에서 이 기록을 지울까요?',remove:'기록 지우기',removeFromMap:'내 지도에서 지우기',deleted:'내 지도에서 기록을 지웠어요.',deleteError:'기록을 지우지 못했어요.',
+    photoHint:'내 사진과 촬영 위치를 남겨요.',build:'지도에 건물 세우기',points:'내 포인트',special:'특별한 장소',event:'이벤트',objectHint:'소개와 위치 등록',
+    stars:'추천이 쌓이면 별 다섯까지',starHint:(n:string)=>`추천 ${n}개에서 별이 하나씩 늘어요.`,
+  },
+  en:{
+    add:'Add to the map',entry:'Add photos, places or businesses',register:'Add a place',types:'Sights, food spots, festivals and events',
+    choose:'Choose a location',pin:'Placement flag',pinHint:'Drag the flag or tap a spot on the map.',confirm:'Add a place here',cancel:'Cancel',
+    type:'Place type',name:'Place name',nameHint:'Name shown on the map',intro:'About this place',introHint:'Tell others what you liked or leave a tip (optional).',
+    removePhoto:'Remove photo',photoError:'Could not open the saved photo.',visibility:'Who can see it?',scope:'Map view',private:'Only me',mine:'My map',shared:'Shared map',
+    checking:'Checking points for sharing…',offline:'The shared map is unavailable. You can save to My map.',
+    publicInfo:'Anyone can see the name, exact location, description and any attached photo.',balance:(n:string)=>`Balance ${n}P`,low:'You need more points.',privateInfo:'Saved on this device. No points needed.',
+    save:'Save to My map',publish:(n:string)=>`Share for ${n}P`,saved:'Place saved to My map.',published:'Place added to the shared map.',shareError:'Could not share this place. Try again in a moment.',saveError:'Could not save this place on your device.',
+    deleteAsk:'Remove this place from My map?',remove:'Remove place',removeFromMap:'Remove from My map',deleted:'Place removed from My map.',deleteError:'Could not remove this place.',
+    photoHint:'Save a photo and where you took it.',build:'Build on the map',points:'My points',special:'Special spot',event:'Event',objectHint:'Add a description and location',
+    stars:'Earn up to five stars',starHint:(n:string)=>`Gain a star at ${n} recommendations.`,
+  },
+  ja:{
+    add:'地図に追加',entry:'写真・場所・店舗を追加',register:'場所を登録',types:'観光名所・グルメ・祭り・イベント',
+    choose:'登録する位置を選ぶ',pin:'位置を示す旗',pinHint:'旗を移動するか、地図上の場所をタップしてください。',confirm:'この位置に場所を登録',cancel:'キャンセル',
+    type:'場所の種類',name:'場所の名前',nameHint:'地図に表示する名前',intro:'紹介',introHint:'おすすめの理由や訪問のヒントを書きましょう（任意）。',
+    removePhoto:'写真を外す',photoError:'保存した写真を開けませんでした。',visibility:'公開範囲',scope:'地図の表示範囲',private:'自分のみ',mine:'マイ地図',shared:'共有地図',
+    checking:'共有に必要なポイントを確認しています…',offline:'共有地図に接続できません。マイ地図には保存できます。',
+    publicInfo:'場所の名前、正確な位置、紹介文、添付した写真が公開されます。',balance:(n:string)=>`残高 ${n}P`,low:'ポイントが不足しています。',privateInfo:'この端末に保存されます。ポイントは不要です。',
+    save:'マイ地図に保存',publish:(n:string)=>`${n}Pで共有`,saved:'マイ地図に保存しました。',published:'共有地図に追加しました。',shareError:'場所を共有できませんでした。しばらくしてから再度お試しください。',saveError:'この端末に場所を保存できませんでした。',
+    deleteAsk:'この場所をマイ地図から削除しますか？',remove:'場所を削除',removeFromMap:'マイ地図から削除',deleted:'マイ地図から削除しました。',deleteError:'場所を削除できませんでした。',
+    photoHint:'写真と撮影場所を記録します。',build:'地図に建物を建てる',points:'マイポイント',special:'特別な場所',event:'イベント',objectHint:'紹介と位置を登録',
+    stars:'おすすめが増えると星は最大5つに',starHint:(n:string)=>`おすすめが ${n} 件に達するごとに星が増えます。`,
+  },
+  'zh-Hans':{
+    add:'添加到地图',entry:'添加照片、地点或商家',register:'登记地点',types:'景点、美食、节庆和活动',
+    choose:'选择登记位置',pin:'位置旗标',pinHint:'拖动旗标，或点按地图上的地点。',confirm:'在此处登记地点',cancel:'取消',
+    type:'地点类型',name:'地点名称',nameHint:'在地图上显示的名称',intro:'地点介绍',introHint:'写下推荐理由或游玩提示（选填）。',
+    removePhoto:'移除照片',photoError:'无法打开已保存的照片。',visibility:'公开范围',scope:'地图显示范围',private:'仅自己可见',mine:'我的地图',shared:'共享地图',
+    checking:'正在查询分享所需积分…',offline:'无法连接共享地图。你仍可保存到我的地图。',
+    publicInfo:'地点名称、准确位置、介绍和附加的照片将公开。',balance:(n:string)=>`积分余额 ${n}P`,low:'积分不足。',privateInfo:'仅保存在此设备，无需积分。',
+    save:'保存到我的地图',publish:(n:string)=>`花费 ${n}P 分享`,saved:'地点已保存到我的地图。',published:'地点已添加到共享地图。',shareError:'无法分享地点，请稍后重试。',saveError:'无法将地点保存到此设备。',
+    deleteAsk:'要从我的地图移除此地点吗？',remove:'移除地点',removeFromMap:'从我的地图移除',deleted:'已从我的地图移除地点。',deleteError:'无法移除此地点。',
+    photoHint:'记录照片和拍摄地点。',build:'在地图上建造建筑',points:'我的积分',special:'特别地点',event:'活动',objectHint:'添加介绍和位置',
+    stars:'最多可获得五颗星',starHint:(n:string)=>`推荐数达到 ${n} 时各增加一颗星。`,
+  },
+  'zh-Hant':{
+    add:'加入地圖',entry:'加入照片、地點或商家',register:'登記地點',types:'景點、美食、節慶和活動',
+    choose:'選擇登記位置',pin:'位置旗標',pinHint:'拖曳旗標，或點按地圖上的地點。',confirm:'在這裡登記地點',cancel:'取消',
+    type:'地點類型',name:'地點名稱',nameHint:'在地圖上顯示的名稱',intro:'地點介紹',introHint:'寫下推薦理由或造訪提示（選填）。',
+    removePhoto:'移除照片',photoError:'無法開啟已儲存的照片。',visibility:'公開範圍',scope:'地圖顯示範圍',private:'僅自己可見',mine:'我的地圖',shared:'共享地圖',
+    checking:'正在查詢分享所需點數…',offline:'無法連線至共享地圖。你仍可儲存到我的地圖。',
+    publicInfo:'地點名稱、精確位置、介紹和附加的照片將公開。',balance:(n:string)=>`點數餘額 ${n}P`,low:'點數不足。',privateInfo:'僅儲存在此裝置，無需點數。',
+    save:'儲存到我的地圖',publish:(n:string)=>`花費 ${n}P 分享`,saved:'地點已儲存到我的地圖。',published:'地點已加入共享地圖。',shareError:'無法分享地點，請稍後再試。',saveError:'無法將地點儲存到此裝置。',
+    deleteAsk:'要從我的地圖移除這個地點嗎？',remove:'移除地點',removeFromMap:'從我的地圖移除',deleted:'已從我的地圖移除地點。',deleteError:'無法移除地點。',
+    photoHint:'記錄照片和拍攝地點。',build:'在地圖上建造建築',points:'我的點數',special:'特別地點',event:'活動',objectHint:'加入介紹和位置',
+    stars:'最多可獲得五顆星',starHint:(n:string)=>`推薦數達到 ${n} 時各增加一顆星。`,
+  },
+} satisfies Record<TravelLanguage,unknown>;

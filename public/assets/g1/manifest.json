@@ -1,0 +1,102 @@
+[
+  {
+    "file": "character.glb",
+    "sourceSha256": "4d35c182b6efcb120e74f2f39b496337bdefab9f2b28062881ffa48b46043cbf",
+    "bytes": 305780
+  },
+  {
+    "file": "car.glb",
+    "sourceSha256": "442191e01f58f6d7a347c06023bc18d6ec6fbbf48ce0e92845c2704f303a82d6",
+    "bytes": 280844
+  },
+  {
+    "file": "airplane.glb",
+    "sourceSha256": "1ed32a0c2c93c115892aeb2e8cf4b44944fe54d0b0e257ef5fad9e61533dab25",
+    "bytes": 196776
+  },
+  {
+    "file": "collection_book.glb",
+    "sourceSha256": "a9f0534dd89395cba17b9d8bcbd406d1f680f0ae04d36d55c652358ed4e5ea3e",
+    "bytes": 146308
+  },
+  {
+    "file": "gift.glb",
+    "sourceSha256": "e12c53831009817fdf7af0986e14c1782306e5dcd37695409b27d1d471279af9",
+    "bytes": 137452
+  },
+  {
+    "file": "map_pin.glb",
+    "sourceSha256": "3487d0126b3311e81942061241ceb0d1a5eff89fc040b9eea8ab1ed683ce7b61",
+    "bytes": 122236
+  },
+  {
+    "file": "character.webp",
+    "sourceSha256": "aa5f3c9eef2869d3aee22acb6191c405f8b9c7292f527ffd3ef3cc8efe40762f",
+    "bytes": 11984
+  },
+  {
+    "file": "car.webp",
+    "sourceSha256": "d7e46d2579caf8f9d7944210d8212b4efbc2de4fffa76625e430c3ce56bdeefa",
+    "bytes": 14716
+  },
+  {
+    "file": "airplane.webp",
+    "sourceSha256": "4bc3f1b4c0dc581765d62b165eb9d2bd8801ee253c1b19af398e09f7f4cb50e8",
+    "bytes": 13268
+  },
+  {
+    "file": "collection_book.webp",
+    "sourceSha256": "47e25fdaf0acf99f50635a5f7c79e4930ea51aa91ced1a7857ceabad255c6dc6",
+    "bytes": 12056
+  },
+  {
+    "file": "gift.webp",
+    "sourceSha256": "21b2d67144b2e54696a2aac39d5601eee87cc0a3f28c25614020e609c18e7327",
+    "bytes": 11284
+  },
+  {
+    "file": "map_pin.webp",
+    "sourceSha256": "6e330cc9de0201845238d4b160229ab1d204154901703bede459a685973cc905",
+    "bytes": 10708
+  },
+  {
+    "file": "shop_G0.webp",
+    "sourceSha256": "bba9992c113aa72e4d1f874ceb7badbb620c300575b9c6b0bec2244df3b40652",
+    "bytes": 14994
+  },
+  {
+    "file": "shop_G1.webp",
+    "sourceSha256": "d9911b0038a1be279957c82c9451516d4c599c4228fbfc6a46e99a3d3cf17dbf",
+    "bytes": 23934
+  },
+  {
+    "file": "shop_G2.webp",
+    "sourceSha256": "daac992bfca828a43311c4205fee9eb13d8a64f215c59e2dc73cf579875f181f",
+    "bytes": 21954
+  },
+  {
+    "file": "shop_G3.webp",
+    "sourceSha256": "e64d82ff46cd69a7ce03ef4ae3b34e580ae6924f5febb57817ef0cb725799c9f",
+    "bytes": 19188
+  },
+  {
+    "file": "place_G0.webp",
+    "sourceSha256": "4b22af1c08f998db800effcc334017d6a4939450f93dc29a0d3514d875f592e8",
+    "bytes": 12162
+  },
+  {
+    "file": "place_G1.webp",
+    "sourceSha256": "89a44957cbe9863583d8f991caa058ee5af7d5d1b0555a91ce3eb4849493054c",
+    "bytes": 21400
+  },
+  {
+    "file": "place_G2.webp",
+    "sourceSha256": "13205e7a0ad70c818183979848088a19878a551c88a99548a2e9b467d9ae5d63",
+    "bytes": 25740
+  },
+  {
+    "file": "place_G3.webp",
+    "sourceSha256": "a2e799ffdf390dfedd74a516524147974171d3568d6bd82dba222d389203344a",
+    "bytes": 24606
+  }
+]

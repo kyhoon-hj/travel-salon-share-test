@@ -1,0 +1,44 @@
+.mobile-app .map-view-controls>.map-flag-toggle{display:grid;place-items:center;width:46px;height:46px;min-height:46px;padding:0;border:1px solid #ddad86;border-radius:50%;background:#fff5e6;color:#8c4218;box-shadow:0 3px 10px #233e2c26}
+.mobile-app .map-view-controls>.map-flag-toggle[aria-pressed=true]{background:#9f4016;color:#fff;border-color:#fff}
+.travel-map .map-flag-pin{display:grid;place-items:center;width:38px;height:38px;min-height:38px;padding:0;border:3px solid #fff;border-radius:50%;background:#a64319;color:#fff;box-shadow:0 2px 7px #27131480;font-size:22px;font-weight:700;line-height:1;z-index:5}
+.travel-map .map-flag-pin.is-story{background:#7050a3}
+.travel-map .map-flag-pin.is-draft{width:48px;height:48px;font-size:28px;cursor:grab;touch-action:none;z-index:7}
+.travel-map .map-flag-pin.is-draft:active{cursor:grabbing}
+.map-tab.flag-placing .map-explore-top,.map-tab.flag-placing .map-style-switch,.map-tab.flag-placing .map-tool-toggle,.map-tab.flag-placing .map-center-button,.map-tab.flag-placing .map-peek,.map-tab.flag-placing .map-desktop-list{display:none}
+.map-tab.flag-placing .travel-map :is(.photo-pin,.photo-cluster-pin){visibility:hidden;pointer-events:none}
+.mobile-app .map-tab.flag-placing .map-view-controls{top:14px}
+.flag-placement{position:absolute;z-index:9;bottom:calc(35px + env(safe-area-inset-bottom,0px));left:50%;width:min(470px,calc(100% - 26px));transform:translateX(-50%);border:1px solid #eadbcd;border-radius:22px;padding:12px;background:#fffdf7;color:#29493c;box-shadow:0 10px 28px #233e2c36}
+.flag-placement header{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+.flag-placement header strong{font-size:1.05rem}.flag-placement p{margin:0 0 11px;font-size:.875rem;color:#52685b}
+.flag-placement-actions{display:grid}
+.flag-placement-actions>button{min-width:0;min-height:46px;font-size:.875rem;padding-inline:8px}
+.map-note-kinds{display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0;border:0}
+.map-note-kinds legend{font-weight:650;margin-bottom:6px}
+.map-note-sheet .map-note-kinds label{display:flex;align-items:center;gap:5px;padding:6px 8px;min-height:44px;border:1px solid #d9e2d7;border-radius:12px;background:#fff}
+.map-note-sheet .map-note-kinds label:has(input:checked){border-color:#416c57;background:#e7f0e6}
+.map-note-kinds,.map-note-visibility{min-width:0}
+.map-note-sheet label>input[type=radio]{flex:none;width:17px;height:17px;margin:0;accent-color:#2f6655}
+.travel-map .map-flag-pin[data-place-kind='sight']{background:#17647e}
+.travel-map .map-flag-pin[data-place-kind='food']{background:#a1372a}
+.travel-map .map-flag-pin[data-place-kind='festival'],.travel-map .map-flag-pin[data-place-kind='event']{background:#7050a3}
+.travel-map .map-flag-pin[data-place-kind='other']{background:#51596e}
+.map-note-sheet form,.map-note-sheet label{display:grid;gap:8px}.map-note-sheet form{gap:13px}
+.map-note-sheet label :is(input:not([type=radio]),textarea){width:100%;min-width:0;min-height:44px;border:1px solid #cddccc;border-radius:12px;background:#fff;padding:10px;font:inherit;color:inherit}
+.map-note-sheet form small{color:#52685b}.map-note-body{white-space:pre-wrap;overflow-wrap:anywhere}
+.map-note-photo-actions,.map-note-visibility{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.map-note-visibility{margin:0;padding:0;border:0}.map-note-visibility legend{margin-bottom:6px;font-weight:650}
+.map-note-photo-actions button{min-width:0;min-height:44px;padding-inline:8px;overflow-wrap:anywhere}.map-note-photo-actions svg{flex:none}
+.map-note-sheet .map-note-visibility label{display:flex;align-items:center;gap:7px;min-height:44px;padding:6px 9px;border:1px solid #d6ded0;border-radius:12px;overflow-wrap:anywhere}.map-note-visibility label:has(input:checked){border-color:#368066;background:#e9f4ec}
+.map-note-visibility-info{display:grid;gap:4px}
+.map-note-photo{display:grid;gap:4px;margin:0}.map-note-photo img{display:block;width:100%;max-height:34vh;object-fit:contain;border-radius:12px;background:#f2efe5}.map-note-photo button{justify-self:end;min-height:44px}
+.nearby-transit-card{display:grid;gap:12px;padding:17px;background:#fffdf7;border:1px solid #e6eadb;border-radius:22px}
+.nearby-layout{grid-template-areas:'forecast' 'actions' 'transit' 'events' 'traffic'}
+.nearby-transit-card{grid-area:transit;min-width:0}.nearby-roads{grid-area:traffic;min-width:0}
+@media(min-width:1024px){.nearby-layout{grid-template:'forecast events' auto 'actions events' auto 'transit events' auto 'traffic events' 1fr / minmax(275px,.9fr) minmax(0,1.25fr)}}
+.nearby-transit-group{display:grid;gap:4px}.nearby-transit-group h3{display:flex;gap:6px;align-items:center;margin:4px 0;font-size:1rem;color:#2d5242}
+.nearby-transit-group ul{display:grid;list-style:none;padding:0;margin:0}
+.nearby-transit-group li button{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;min-height:48px;padding:6px 5px;background:none;border-radius:0;border-bottom:1px solid #e6eadb;color:#2b5042;text-align:left}
+.nearby-transit-group li button span{min-width:0;display:grid;gap:2px}.nearby-transit-group li :is(strong,small){overflow-wrap:anywhere}.nearby-transit-group li button svg{flex-shrink:0}.nearby-transit-group p{margin:4px 0}
+.nearby-data-credit{font-size:.75rem;justify-self:start;color:#52685b}.nearby-roads{padding:14px;background:#fffdf7;border:1px solid #e6eadb;border-radius:18px}.nearby-roads>summary{cursor:pointer;font-weight:700;color:#2d5242;min-height:44px;align-content:center}.event-card-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.event-card-actions .text-button{min-height:44px}
+.festival-card>button{display:grid;grid-template-columns:82px minmax(0,1fr) auto;align-items:center;gap:12px;width:100%;min-height:98px;padding:9px;text-align:left;border:1px solid #e6eadb;border-radius:15px;background:#fffdf7;color:#284e40}
+.festival-photo{display:grid;place-items:center;min-width:0;aspect-ratio:1;background:#eee9dc;color:#6b7361;border-radius:10px;overflow:hidden}.festival-photo img{width:100%;height:100%;object-fit:contain}.festival-card-copy{display:grid;gap:4px;overflow-wrap:anywhere}.festival-card-copy small{line-height:1.4}.festival-photo-credit{font-size:.69rem;color:#52685b}
+.festival-detail .festival-photo{aspect-ratio:auto;max-height:42vh;margin-bottom:6px}.festival-detail .festival-photo img{max-height:42vh}.festival-detail dl{display:grid;gap:7px}.festival-detail dl div{display:grid;grid-template-columns:45px 1fr;gap:8px}.festival-detail dt{font-weight:700}.festival-detail dd{margin:0}.festival-description{white-space:pre-wrap;overflow-wrap:anywhere}.festival-detail :is(.primary,.festival-description){margin-bottom:10px}

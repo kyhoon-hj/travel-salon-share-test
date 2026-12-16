@@ -1,0 +1,15 @@
+.travel-header-controls{display:flex;align-items:center;gap:6px;min-width:0}
+.mobile-app .travel-settings-launch{display:grid;place-items:center;width:44px;height:44px;min-width:44px;padding:0;border:1px solid #d9e4d7;border-radius:50%;background:#fffdf6;color:#36614e}
+.mobile-app .travel-settings-launch:hover{background:#e8f1e8}
+.travel-preferences{display:grid;gap:14px}.travel-preferences label{display:grid;gap:6px}.travel-preferences label span{display:flex;align-items:center;gap:7px;font-weight:700;color:#2c5142}
+.travel-preferences select{width:100%;appearance:auto;min-height:46px;padding:8px 11px;border:1px solid #d5ddd1;border-radius:12px;background:#fffdf7;color:#274e3e;font:inherit}.travel-preferences small{color:#56695e}
+.travel-preferences a{justify-self:start;min-height:44px;display:inline-flex;align-items:center;gap:6px}
+.travel-official-guide{padding:14px 15px;border-radius:18px;background:#fffdf7;border:1px solid #e0e8db;color:#2d5242}.travel-official-guide p{margin:0 0 8px}.travel-official-guide a{display:inline-flex;align-items:center;gap:7px;min-height:44px}
+.mobile-app .brand{min-width:0}.mobile-app .brand>span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:400px){
+  .mobile-app .app-header{gap:6px;padding-inline:12px}
+  .mobile-app .brand{gap:6px;font-size:1rem}
+  .mobile-app .brand-mark{flex:none}
+  .travel-header-controls{flex:none;gap:4px}
+  .mobile-app .travel-header-controls .region-select select{max-width:clamp(52px,17vw,74px);text-overflow:ellipsis}
+}
