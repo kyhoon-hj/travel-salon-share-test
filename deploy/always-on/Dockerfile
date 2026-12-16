@@ -3,7 +3,7 @@ WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci --no-audit --no-fund
 COPY index.html metadata.json tsconfig.json vite.config.ts ./
-COPY scripts/compressed-assets.ts scripts/toss-bundle-config.ts ./scripts/
+COPY scripts/compressed-assets.ts scripts/toss-bundle-config.ts scripts/menu-ocr-assets.ts ./scripts/
 COPY public ./public
 COPY src ./src
 RUN npm run build

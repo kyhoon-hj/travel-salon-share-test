@@ -16,6 +16,7 @@
 !scripts/start.mjs
 !scripts/compressed-assets.ts
 !scripts/toss-bundle-config.ts
+!scripts/menu-ocr-assets.ts
 !deploy/
 !deploy/always-on/
 !deploy/always-on/Dockerfile
